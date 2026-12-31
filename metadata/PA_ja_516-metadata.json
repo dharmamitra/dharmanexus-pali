@@ -13,5 +13,32 @@
     "Buddhist Wisdom Verses. 551 verses from the Canon_Anandajoti, 2010",
     "Bibliography_tib_skt_philology_Dan Martin, 2006",
     "How Ajatasatru Was Reformed. Domestication of ’Ajase’ and Stories in Buddhist History_Michael RADICH, 2011"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 516"
+    },
+    "titles": {
+      "original": "Mahākapijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul15.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

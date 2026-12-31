@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Vorschriften fur die Buddhistische Nonnengemeinde im Vinaya Pitaka der Theravadin_Ute Hüsken, 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bi-Vb Pc83"
+    },
+    "titles": {
+      "original": "Bhikkhunī Vibhaṅga Pācittiya 83",
+      "english": "Ordaining two in the same year"
+    },
+    "location": {
+      "section": "Bhikkhunī Vibhaṅga (bi-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

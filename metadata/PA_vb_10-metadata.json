@@ -12,5 +12,32 @@
     "Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya_Bhikkhu Bodhi 2003_x",
     "Requisites of Enlightenment. Bodhipakkhiya Dipani_Ledi Sayadaw, 2007 (1971)",
     "Buddhist Path to Awakening A Study of the Bodhi-Pakkhiya Dhamma_R M Gethin 2001(1992)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vb 10"
+    },
+    "titles": {
+      "original": "Bojjhaṅgavibhaṅga"
+    },
+    "location": {
+      "section": "Vibhaṅga (vb)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh02m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,32 @@
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933",
     "Jataka Together with Its Commentary 3_ V. Fausböll, 1883",
     "Loukota_The Goods that Cannot Be Stolen_Mercantile Faith in Kumāralāta's Garland of Examples Adorned by Poetic Fancy"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 387"
+    },
+    "titles": {
+      "original": "Sūcijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,32 @@
     "Buddhist Legends. Dhammapada Commentary.Vol1_Eugene W. Burlingame, 1921 / Buddhist Legends. Dhammapada Commentary.Vol3_Eugene W. Burlingame, 1921",
     "Great Disciples of the Buddha. Their Lives, Their Works, Their Legacy_Nyanaponika Thera, Hellmuth Hecker, Bhikkhu Bodhi, 2003",
     "Söhnen-Thieme_Buddhist tales in the Mahabharata"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 354"
+    },
+    "titles": {
+      "original": "Uragajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

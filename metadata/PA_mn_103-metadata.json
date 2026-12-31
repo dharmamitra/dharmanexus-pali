@@ -18,5 +18,33 @@
     "Middle Land, Middle Way - A Pilgrim's Guide To The Buddha's India_S. Dhammika",
     "Pain and its Ending. Four Noble Truths in Theravada Buddhist Canon_Carol S. Anderson, 1999",
     "Philosophy and its Development in Nikayas and Abhidhamma_UMIMARO WATANABE, 1983"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 103",
+      "pts": "MN ii 238"
+    },
+    "titles": {
+      "original": "Kinti Sutta",
+      "english": "Is This What You Think Of Me?"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

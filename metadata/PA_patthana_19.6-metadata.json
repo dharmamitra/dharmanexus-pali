@@ -9,5 +9,32 @@
   "reflit_confidence": "medium",
   "reflit_sources": [
     "Guide Through the Abhidhamma Pitaka & Paticca-Samuppada, Doctr. of Dep. orig_NYANATILOKA MAHÁTHERA, 1938, 1957, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Patthana 19.6"
+    },
+    "titles": {
+      "original": "Vitakkattika"
+    },
+    "location": {
+      "section": "Patthana (patthana)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m11.mul14.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

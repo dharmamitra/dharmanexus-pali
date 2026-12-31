@@ -11,5 +11,33 @@
     "Great Disciples of the Buddha. Their Lives, Their Works, Their Legacy_Nyanaponika Thera, Hellmuth Hecker, Bhikkhu Bodhi, 2003",
     "Reexamining Jhana. Towards a Critical Reconstruction of Early Buddhist Soteriology _Grzegorz Polak, 2011",
     "Right View, Red Rust, and White Bones. A Reexamination of Buddhist Teachings on Female Inferiority_Allison A. Goodwin_JBE_19.2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 78",
+      "pts": "MN ii 22"
+    },
+    "titles": {
+      "original": "Samaṇamuṇḍika Sutta",
+      "english": "With Uggāhamāna Samaṇamaṇḍikāputta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

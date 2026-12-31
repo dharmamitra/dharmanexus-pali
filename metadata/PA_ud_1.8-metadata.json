@@ -16,5 +16,32 @@
     "Woman under primitive Buddhism. LAYWOMEN AND ALMSWOMEN_I. B. Horner, 1930",
     "UDANA. Translated from the Pali_PETER MASEFIELD, 1997",
     "Bull of a man. Images of Masculinity, Sex, and the Body in Indian Buddhism_John Powers, 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 1.8",
+      "pts": "Ud 5"
+    },
+    "titles": {
+      "original": "Saṅgāmaji Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

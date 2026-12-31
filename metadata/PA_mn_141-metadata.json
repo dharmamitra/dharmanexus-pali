@@ -11,5 +11,33 @@
     "Analayo_The Dawn of Abhidharma",
     "Pali literature. Including the canonical literature in Prakrit and Sanskrit of all the Hinayana schools of Buddhism_K. R Norman, 1983",
     "Rethinking the Buddha. Early Buddhist Philosophy as Meditative Perception_Eviatar Shulman, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 141",
+      "pts": "MN iii 248"
+    },
+    "titles": {
+      "original": "Saccavibhaṅga Sutta",
+      "english": "The Analysis of the Truths"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

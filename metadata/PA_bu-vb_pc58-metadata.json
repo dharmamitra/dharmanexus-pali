@@ -13,5 +13,32 @@
     "Vinaya Pitaka vol 5 - Cullavagga_I.B Horner",
     "Vinayavibhanga zum Bhiksupratimoksa der Sarvastivadins_Rosen, 1959",
     "Vorschriften fur die Buddhistische Nonnengemeinde im Vinaya Pitaka der Theravadin_Ute Hüsken, 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pc58"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pācittiya 58",
+      "english": "Not making stains on a new robe"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

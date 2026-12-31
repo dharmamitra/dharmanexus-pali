@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Great Disciples of the Buddha. Their Lives, Their Works, Their Legacy_Nyanaponika Thera, Hellmuth Hecker, Bhikkhu Bodhi, 2003",
     "Harvey_Vinaya and degrees of culpability"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pc6"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pācittiya 6",
+      "english": "Lying down with a woman"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

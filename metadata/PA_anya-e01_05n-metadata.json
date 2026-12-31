@@ -12,5 +12,34 @@
     "Reference Table of Pali Literature_Bhikkhu Nyanatusita, 2008",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen",
     "Arahant Mahinda - Redactor of the Buddhapujava in Sinhala Buddhism_Suwanda H J Sugunasiri, 2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Anya E0105n"
+    },
+    "titles": {
+      "original": "Visuddhimagga nidānakathā",
+      "english": "An Introduction to the Visuddhimagga"
+    },
+    "location": {
+      "section": "Visuddhimagga (anya-e01)"
+    },
+    "edition": {
+      "collection": "Anya",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:history",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

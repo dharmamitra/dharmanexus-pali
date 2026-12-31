@@ -18,5 +18,32 @@
     "Somatics of Liberation. Ideas about Embodiment in Buddhism from its Origin to 5.c_Michael David Radich, 2007_OCR",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen",
     "Tournier_Eltschinger_Sernesi_Archaeologies of the Written_Indian, Tibetan, and Buddhist Studies in Honour of Cristina Scherrer-Schaub"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 18",
+      "pts": "DN ii 200"
+    },
+    "titles": {
+      "original": "Janavasabha Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

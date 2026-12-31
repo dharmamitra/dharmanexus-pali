@@ -15,5 +15,33 @@
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Religious Belief and Practice among Sri Lankan Buddhistsin the UK_David Azzopardi, 2010",
     "Theravada Buddhism. Continuity, Diversity, and Identity_Kate Crosby, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kp 9",
+      "pts": "Kp 8"
+    },
+    "titles": {
+      "original": "Mettā Sutta"
+    },
+    "location": {
+      "section": "Khuddakapāṭha (kp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0501m.mul8.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:prayer",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

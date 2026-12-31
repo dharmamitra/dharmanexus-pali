@@ -10,5 +10,31 @@
   "reflit_sources": [
     "Handbook of Pali Literature_Oskar von Hinüber, 1996",
     "Vinaya Pitaka vol 6 - Parivara_I.B Horner"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pvr 1.5"
+    },
+    "titles": {
+      "original": "Samuṭṭhānavāra"
+    },
+    "location": {
+      "section": "Parivāra (pvr)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m4.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

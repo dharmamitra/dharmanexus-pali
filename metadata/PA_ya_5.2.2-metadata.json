@@ -12,5 +12,32 @@
     "Guide Through the Abhidhamma Pitaka_NYANATILOKA MAHÁTHERA, 1938, 1957, 2007",
     "Ronkin_Early Buddhist Metaphysics",
     "Metaphysics of Experience. From the Buddha’s Teaching to the Abhidhamma_Noa Gal, 2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ya 5.2.2"
+    },
+    "titles": {
+      "original": "Nirodhavāra"
+    },
+    "location": {
+      "section": "Yamaka (ya)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m4.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

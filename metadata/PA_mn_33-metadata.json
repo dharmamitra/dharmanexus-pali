@@ -18,5 +18,32 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Satipatthana. The Direct Path to Realization_Analayo, 2006",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 33",
+      "pts": "MN i 220"
+    },
+    "titles": {
+      "original": "Mahāgopālaka Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

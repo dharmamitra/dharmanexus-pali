@@ -12,5 +12,33 @@
     "Buddha in Theravada Buddhism. A Study of the Concept of Buddha in the Pali Commentaries_Toshiichi Endo, 1997",
     "Buddhist theory of pratyaksa… Dignaga and Dharmakirti_PHRAMAHA SOMBOON WAT ANA, 2003",
     "GLOBAL RECOVERY. The Buddhist Perspective_symposium2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk Abh02a"
+    },
+    "titles": {
+      "original": "Vibhaṅga-aṭṭhakathā",
+      "english": "The Dispeller of Delusion"
+    },
+    "location": {
+      "section": "Sammohavinodanī-aṭṭhakathā (atk-abh02)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,33 @@
     "Perspectives on Satipatthana_Analayo, 2014",
     "Sharf_Early Buddhist Accounts of Non-conceptual Sense Perception",
     "Two Traditions of Meditation in Ancient India_Johannes Bronkhorst, 1993"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 20",
+      "pts": "MN i 118"
+    },
+    "titles": {
+      "original": "Vitakkasaṇṭhāna Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

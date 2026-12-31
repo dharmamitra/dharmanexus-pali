@@ -7,5 +7,33 @@
   "filename": "PA_vv_34",
   "raw_metadata": "# Daddallavimānavatthu (Vv 34)\n\n**ID:** Vv 34  \n**Section:** Vimānavatthu (vv)  \n**Collection:** Sutta  \n**Title (Pali):** Daddallavimānavatthu  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0506m.mul0.xml](https://tipitaka.org/romn/cscd/s0506m.mul0.xml)\n\n## AI-generated Overview (from reference literature)\n\n*This overview was drafted by an AI model from the cited scholarship and catalog data and may contain errors; verify against the sources before relying on it.*\n\nThe *Daddallavimānavatthu* (Vv 34), translated into English as \"Dazzling Mansion\", is a verse narrative within the *Vimānavatthu* collection. The narrative centers on a conversation among devas concerning the superior merit of directing almsgiving toward the Noble Saṅgha as a whole rather than presenting gifts to individual monks.\n\n*No discussion of this text was found in the reference-literature corpus; the overview relies on catalog data.*\n\n**Parallels and text reuse**\n\n- Passage-level parallels: Kv 17.9 Navattabbaṁsaṁghassadinnaṁmahapphalantikathā; Vv 44 Vihāravimānavatthu\n- Mentioned in: SN 11.16 Yajamānasutta\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vv 34"
+    },
+    "titles": {
+      "original": "Daddallavimānavatthu"
+    },
+    "location": {
+      "section": "Vimānavatthu (vv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0506m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

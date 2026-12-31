@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "History of Indian Buddhism. From Sakyamuni to Early Mahayana_Hirakawa Akira, 1990"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pp 1.3"
+    },
+    "titles": {
+      "original": "Tikauddesa"
+    },
+    "location": {
+      "section": "Puggalapaññatti (pp)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m2.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

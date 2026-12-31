@@ -20,5 +20,33 @@
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Survey of the Essence of Dhammasangani in Abhidhamma_Tan Poh Beng, 2015",
     "Unifying buddhist philosophical views_IABU 2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika Abh07t"
+    },
+    "titles": {
+      "original": "Abhidhammatthasaṅgaho",
+      "english": "Compendium of Philosophy"
+    },
+    "location": {
+      "section": "Tīkā Abhidhammatthasaṅgaho (tika-abh07)"
+    },
+    "edition": {
+      "collection": "Tika-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

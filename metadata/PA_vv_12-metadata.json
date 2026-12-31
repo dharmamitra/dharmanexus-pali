@@ -7,5 +7,33 @@
   "filename": "PA_vv_12",
   "raw_metadata": "# Dutiyapatibbatāvimānavatthu (Vv 12)\n\n**ID:** Vv 12  \n**Section:** Vimānavatthu (vv)  \n**Collection:** Sutta  \n**Title (Pali):** Dutiyapatibbatāvimānavatthu  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0506m.mul0.xml](https://tipitaka.org/romn/cscd/s0506m.mul0.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vv 12"
+    },
+    "titles": {
+      "original": "Dutiyapatibbatāvimānavatthu"
+    },
+    "location": {
+      "section": "Vimānavatthu (vv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0506m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

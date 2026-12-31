@@ -14,5 +14,31 @@
     "Buddhist-Christian Dialogue and Action in Theravada Countries...Buddhadasa and Aloysius Pieris_In-gun Kang, SJ, 2012",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Somatics of Liberation. Ideas about Embodiment in Buddhism from its Origin to 5.c_Michael David Radich, 2007_OCR"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 44 (It 2.17 PTS It 38)"
+    },
+    "titles": {
+      "original": "Nibbānadhātu Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

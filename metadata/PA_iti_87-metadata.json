@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Itivuttaka_Ernst Windisch, 1889"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 87 (It 3.38 PTS It 82)"
+    },
+    "titles": {
+      "original": "Andhakaraṇa Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -18,5 +18,33 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Sutta-Nipata  New Translation from the Pali Canon_H  Saddhatissa,  2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 1.4",
+      "pts": "Snp 12"
+    },
+    "titles": {
+      "original": "Kasibhāradvāja Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

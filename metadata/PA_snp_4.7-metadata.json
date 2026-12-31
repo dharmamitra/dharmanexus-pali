@@ -14,5 +14,33 @@
     "Sutta-Nipata  New Translation from the Pali Canon_H  Saddhatissa,  2013",
     "Dhammapada_F. MAX MÜLLER, 1881",
     "Analayo_Genesis of the bodhisattva ideal"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.7",
+      "pts": "Snp 160"
+    },
+    "titles": {
+      "original": "Tissametteyya Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

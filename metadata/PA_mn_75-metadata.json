@@ -17,5 +17,33 @@
     "Perspectives on Satipatthana_Analayo, 2014",
     "Satipatthana Meditation. A Practice Guide_Analayo, 2018",
     "Tantric Buddhist Apologetics, Or Antinomianism As a Norm (Sexuality)_Isabelle Onians  2002"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 75",
+      "pts": "MN i 501"
+    },
+    "titles": {
+      "original": "Māgaṇḍiya Sutta",
+      "english": "With Māgaṇḍiya"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

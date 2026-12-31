@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Abhidharmakosabhasyam,vol_1,Vasubandhu, Poussin, Pruden,1991"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 61 (It 3.12 PTS It 52)"
+    },
+    "titles": {
+      "original": "Cakkhu Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

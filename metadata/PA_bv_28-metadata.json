@@ -9,5 +9,33 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Early History of Buddhism in Ceylon_E. W. Adikaram, 1946"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bv 28"
+    },
+    "titles": {
+      "original": "Buddhapakiṇṇakakaṇḍa"
+    },
+    "location": {
+      "section": "Buddhavaṁsa (bv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0511m.mul27.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

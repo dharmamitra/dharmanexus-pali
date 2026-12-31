@@ -15,5 +15,32 @@
     "Pali Literature…Canonical Literature in Prakrit and Sanskrit of all Hinayana Schools of Buddhism_K. R. Norman, 1983",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Wynne_The origin of Buddhist meditation"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cnd 1"
+    },
+    "titles": {
+      "original": "Vatthugāthā"
+    },
+    "location": {
+      "section": "Cūḷaniddesa (cnd)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0516m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

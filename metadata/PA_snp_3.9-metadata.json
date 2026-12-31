@@ -16,5 +16,33 @@
     "Liberation of Matter. Examining Jingxi Zhanran’s Philosophy of Buddha-Nature of Insentient Beings in Tiantai Buddhism_Shuman Chen, 2014",
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933",
     "McTighe_Mentoring in the Majjhima Nikaya"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 3.9",
+      "pts": "Snp 115"
+    },
+    "titles": {
+      "original": "Vāseṭṭha Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

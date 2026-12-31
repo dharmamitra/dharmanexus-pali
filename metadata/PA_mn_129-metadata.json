@@ -15,5 +15,33 @@
     "Mindfully Facing Disease and Death_Analayo, 2016",
     "Translating Buddhist Chinese. Problems and prospects_Konrad Meisig, 2010",
     "Wings to Awakening. An Anthology from the Pali Canon_Thanissaro Bhikkhu, ed & tr"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 129",
+      "pts": "MN iii 163"
+    },
+    "titles": {
+      "original": "Bālapaṇḍita Sutta",
+      "english": "The Foolish and the Astute"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

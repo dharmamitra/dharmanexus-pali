@@ -14,5 +14,32 @@
     "Philological Approach to Buddhism_K.R. Norman",
     "Riven by Lust. Incest and Schism in Indian Buddhist Legend and Historiography_Jonathan A. Silk, 2009",
     "Skilling_Eṣā agrā_Images of Nuns in (Mūla-)Sarvāstivādin Literature"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0509a"
+    },
+    "titles": {
+      "original": "Therīgāthā-aṭṭhakathā",
+      "english": "The Commentary on the Verses of the Therīs"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

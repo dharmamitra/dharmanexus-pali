@@ -16,5 +16,33 @@
     "Buddhist Wisdom Verses. 551 verses from the Canon_Anandajoti, 2010",
     "Indian Buddhism. A Survey With Bibliographical Notes_Hajime Nakamura, 1980",
     "Than Hsiang Buddhist e-journal, 2018"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 31",
+      "pts": "DN iii 180"
+    },
+    "titles": {
+      "original": "Siṅgāla Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -10,5 +10,33 @@
   "reflit_sources": [
     "Appleton_Buddha_as_Storyteller",
     "Karma Sonam Palmo_The possibility of female buddhas in exoteric Buddhism"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 6.5"
+    },
+    "titles": {
+      "original": "Anopamātherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

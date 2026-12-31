@@ -18,5 +18,32 @@
     "Mindfully Facing Disease and Death_Analayo, 2016",
     "Pali Literature…Canonical Literature in Prakrit and Sanskrit of all Hinayana Schools of Buddhism_K. R. Norman, 1983",
     "Wallace_Thoughts on Originality, Reuse, and Intertextuality in Buddhist Literature"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 28",
+      "pts": "DN iii 99"
+    },
+    "titles": {
+      "original": "Sampasādanīya Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

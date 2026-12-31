@@ -12,5 +12,32 @@
     "Jataka Together with Its Commentary 7_ V. Fausböll, 1897",
     "Characterization of Ananda in Pali Canon of Theravada. Hagiographic Study_Michael Freedman, 1977",
     "Vinaya Pitaka vol 4 - Mahavagga_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 235"
+    },
+    "titles": {
+      "original": "Vacchanakhajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

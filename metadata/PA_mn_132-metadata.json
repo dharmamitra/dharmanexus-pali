@@ -14,5 +14,33 @@
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Pressing Out Pure Honey. A Practitioner’s Study Guide (Majjhima Nikaya )_Sharda Rogell, 2003",
     "Sanskrithandschriften aus den Turfanfunden.Teil.3_Waldschmidt, 1971"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 132",
+      "pts": "MN iii 189"
+    },
+    "titles": {
+      "original": "Ānandabhaddekaratta Sutta",
+      "english": "Ānanda and One Fine Night"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

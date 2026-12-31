@@ -9,5 +9,33 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Clarke_Vinayas_in_Brill's_Encyclopedia_of_Buddhism"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 21"
+    },
+    "titles": {
+      "original": "Pañcasatikakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m3.mul10.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:history",
+      "genre:narrative",
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

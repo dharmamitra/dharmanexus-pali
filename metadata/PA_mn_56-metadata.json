@@ -19,5 +19,32 @@
     "Reexamining Jhana. Towards a Critical Reconstruction of Early Buddhist Soteriology _Grzegorz Polak, 2011",
     "Semantics of Wholesomeness. Purification of Intention and…Immeasurables (appamanas)in Early Buddhist Thought_Giuliana Martini (Dhammadinna)",
     "Utilization and Application of the Sangiti Sutta. PhD Dissertation Review_Dion Peoples"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 56",
+      "pts": "MN i 371"
+    },
+    "titles": {
+      "original": "Upāli Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

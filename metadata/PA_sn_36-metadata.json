@@ -13,5 +13,31 @@
     "Mindfully Facing Disease and Death_Analayo, 2016",
     "Perspectives on Satipatthana_Analayo, 2014",
     "Kuan_Mindfulness in Early Buddhism"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 36"
+    },
+    "titles": {
+      "original": "Vedanā Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0304m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

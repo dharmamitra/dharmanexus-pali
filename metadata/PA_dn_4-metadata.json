@@ -18,5 +18,32 @@
     "Bibliography_tib_skt_philology_Dan Martin, 2006",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Rhys David and Oldenberg_Vinaya texts"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 4",
+      "pts": "DN i 111"
+    },
+    "titles": {
+      "original": "Soṇadaṇḍa Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0101m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

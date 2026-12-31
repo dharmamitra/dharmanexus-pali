@@ -14,5 +14,32 @@
     "Jataka Together with Its Commentary 4_ V. Fausböll, 1887",
     "Popular Buddhist Texts from Nepal_ Narratives and Rituals of Newar Buddhism_Todd Thornton Lewis, Labh Ratna Tuladha, 2000",
     "Mus_Barabuḍur_part 2"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 489"
+    },
+    "titles": {
+      "original": "Surucijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul13.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

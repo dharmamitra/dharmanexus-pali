@@ -10,5 +10,33 @@
   "reflit_sources": [
     "History of Buddhism in Ceylon. Anuradhapura period, 3d century BC-10th century AD_Walpola Rahula, 1956",
     "Sectes bouddhiques du petit vehicule_Andre Bareau, 1955"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kv 23.1"
+    },
+    "titles": {
+      "original": "Ekādhippāyakathā"
+    },
+    "location": {
+      "section": "Kathāvatthu (kv)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m3.mul30.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

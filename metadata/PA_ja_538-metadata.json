@@ -16,5 +16,32 @@
     "Lele_Disengaged_Buddhism",
     "Skilling and Saerji_How the Buddhas of the Fortunate Aeon First Aspired to Awakening_The pūrva-praṇidhānas of Buddhas 501-750",
     "Buddha and the Shape of Belief. Indic Visual Jatakamalas, vol.1_Leela Aditi Wood, 2005"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 538"
+    },
+    "titles": {
+      "original": "Mūgapakkhajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

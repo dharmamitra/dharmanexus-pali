@@ -7,5 +7,32 @@
   "filename": "PA_ud_8.7",
   "raw_metadata": "# Dvidhāpatha Sutta (Ud 8.7 (PTS Ud 90))\n\n**ID:** Ud 8.7 (PTS Ud 90)  \n**Section:** Udāna (ud)  \n**Collection:** Sutta  \n**Title (Pali):** Dvidhāpatha Sutta  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0503m.mul7.xml](https://tipitaka.org/romn/cscd/s0503m.mul7.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Passage-level parallels: UV 28 Pāpavarga; T 212.29 ◎惡行品第二十九; T 213.28 法集要頌經罪障品第二十八; Uv Kg 28 Sin\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 8.7",
+      "pts": "Ud 90"
+    },
+    "titles": {
+      "original": "Dvidhāpatha Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

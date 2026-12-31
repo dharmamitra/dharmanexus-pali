@@ -16,5 +16,33 @@
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Holz_The Bhadrakarātrī-sūtra_Apotropaic Scriptures in Early Indian Buddhism"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.1",
+      "pts": "Snp 39"
+    },
+    "titles": {
+      "original": "Ratana Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:prayer",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

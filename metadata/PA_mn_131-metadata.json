@@ -16,5 +16,33 @@
     "Heart of the Buddha's Teaching_Thich Nhat Hanh",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Study Of The Sarirarthagatha In The Yogacarabhumi_Hsu-feng Lee, 2017"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 131",
+      "pts": "MN iii 187"
+    },
+    "titles": {
+      "original": "Bhaddekaratta Sutta",
+      "english": "One Fine Night"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -18,5 +18,33 @@
     "Payuto_The Pali Canon",
     "Pressing Out Pure Honey. A Practitioner’s Study Guide (Majjhima Nikaya )_Sharda Rogell, 2003",
     "Wynne_The origin of Buddhist meditation"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 89",
+      "pts": "MN ii 118"
+    },
+    "titles": {
+      "original": "Dhammacetiya Sutta",
+      "english": "Shrines to the Teaching"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

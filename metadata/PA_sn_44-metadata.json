@@ -15,5 +15,31 @@
     "Somatics of Liberation. Ideas about Embodiment in Buddhism from its Origin to 5.c_Michael David Radich, 2007_OCR",
     "Rethinking the Buddha. Early Buddhist Philosophy as Meditative Perception_Eviatar Shulman, 2014",
     "CONTEXTS and DIALOGUE. Yogacara Buddhism and Modern Psychology on the Subliminal Mind_Tao Jiang, 2006"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 44"
+    },
+    "titles": {
+      "original": "Abyākata Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0304m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,32 @@
     "Semantics of Wholesomeness. Purification of Intention and…Immeasurables (appamanas)in Early Buddhist Thought_Giuliana Martini (Dhammadinna)",
     "Pali Literature…Canonical Literature in Prakrit and Sanskrit of all Hinayana Schools of Buddhism_K. R. Norman, 1983",
     "Buddhist Forum 1991_T. Skorupski"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 13",
+      "pts": "DN i 235"
+    },
+    "titles": {
+      "original": "Tevijja Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0101m.mul12.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

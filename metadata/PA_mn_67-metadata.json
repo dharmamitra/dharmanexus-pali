@@ -15,5 +15,33 @@
     "Satipatthana. The Direct Path to Realization_Analayo, 2003",
     "UDANA. Translated from the Pali_PETER MASEFIELD, 1997",
     "Untying the Knots in Buddhism. SELECTED ESSAYS_ALEX WAYMAN, 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 67",
+      "pts": "MN i 456"
+    },
+    "titles": {
+      "original": "Cātuma Sutta",
+      "english": "At Cātumā"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

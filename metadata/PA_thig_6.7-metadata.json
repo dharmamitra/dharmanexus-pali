@@ -9,5 +9,33 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Study of Cetana and the Dynamics of Volition in Theravada Buddhism_Nalini Devdas_thesis, 2004"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 6.7"
+    },
+    "titles": {
+      "original": "Guttātherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

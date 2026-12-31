@@ -16,5 +16,32 @@
     "Sakra in Early Buddhist Art_Leona Anderson_1978",
     "Sanskrithandschriften aus den Turfanfunden.Teil.3_Waldschmidt, 1971",
     "Shulman_Buddha as the Pole of Existence, or the Flower of Cosmos"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 483"
+    },
+    "titles": {
+      "original": "Sarabhamigajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul12.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

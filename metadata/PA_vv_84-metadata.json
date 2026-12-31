@@ -10,5 +10,33 @@
   "reflit_sources": [
     "Mahaprajnaparamitasastra-Vol-1_ÉTIENNE LAMOTTE, tr",
     "Study of the Connotation, Significance and Development of Resolve in Early Buddhism_Lim Hwee San (Shih You Xin), 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vv 84"
+    },
+    "titles": {
+      "original": "Serīsakavimānavatthu"
+    },
+    "location": {
+      "section": "Vimānavatthu (vv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0506m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

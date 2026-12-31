@@ -12,5 +12,32 @@
     "Great Cessation-and-Contemplation (Mo-ho chih-kuan) by T’ien-t’ai Chih-i_Paul L. SWANSON, tr., Provisional edition, 2004",
     "Great Calming and Contemplation of Chih-I. Ch. 1. Synopsis_Neal Arvid Donner (tr)_1976",
     "Meditation in an Indian Buddhist Monastic Code_Jeffrey W Bass, 2013_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 182"
+    },
+    "titles": {
+      "original": "Saṅgāmāvacarajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

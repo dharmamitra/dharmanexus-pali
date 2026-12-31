@@ -16,5 +16,32 @@
     "Buddhist art religion and society at Amaravati_Francis N. J., 2002",
     "Mus_Barabuḍur_part 2",
     "Between the Empires. Society in India 300 BCE to 400 CE_Patrick Olivelle, 2006_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 40"
+    },
+    "titles": {
+      "original": "Khadiraṅgārajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

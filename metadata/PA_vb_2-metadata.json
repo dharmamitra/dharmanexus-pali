@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Pali Language and Literature_Kanai Lal Hazra, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vb 2"
+    },
+    "titles": {
+      "original": "Āyatanavibhaṅga"
+    },
+    "location": {
+      "section": "Vibhaṅga (vb)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh02m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

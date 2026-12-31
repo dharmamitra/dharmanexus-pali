@@ -7,5 +7,32 @@
   "filename": "PA_mnd_5",
   "raw_metadata": "# Paramaṭṭhakasuttaniddesa (Mnd 5)\n\n**ID:** Mnd 5  \n**Section:** Mahāniddesa (mnd)  \n**Collection:** Sutta  \n**Title (Pali):** Paramaṭṭhakasuttaniddesa  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0515m.mul4.xml](https://tipitaka.org/romn/cscd/s0515m.mul4.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Passage-level parallels: Cnd 6 Tissametteyyamāṇavapucchāniddesa; Cnd 8 Mettagūmāṇavapucchāniddesa; Ds 2.1.6 Dvādasa akusala\n- Mentioned in: Snp 4.5 (PTS Snp 156) Paramaṭṭhaka Sutta\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Mnd 5"
+    },
+    "titles": {
+      "original": "Paramaṭṭhakasuttaniddesa"
+    },
+    "location": {
+      "section": "Mahāniddesa (mnd)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0515m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

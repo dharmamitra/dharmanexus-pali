@@ -10,5 +10,33 @@
   "reflit_sources": [
     "Reference Table of Pali Literature_Bhikkhu Nyanatusita, 2008",
     "eJournal of Buddhist Research Studies, Vol. 1, 2015 (Malaysia)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika Abh08t"
+    },
+    "titles": {
+      "original": "Abhidhammāvatāra-purāṇaṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Abhidhammāvatāra-purāṇaṭīkā (tika-abh08)"
+    },
+    "edition": {
+      "collection": "Tika-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya_Bhikkhu Bodhi 2003",
     "Jataka Stories in Theravada Buddhism.  Narrating the Bodhisatta Path_Naomi Appleton,  2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Sk69"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Sekhiya 69",
+      "english": "Sitting on a low seat"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

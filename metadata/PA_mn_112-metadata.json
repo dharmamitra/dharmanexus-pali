@@ -14,5 +14,33 @@
     "Pain and its Ending. Four Noble Truths in Theravada Buddhist Canon_Carol S. Anderson, 1999",
     "Perspectives on Satipatthana_Analayo, 2014",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 112",
+      "pts": "MN iii 29"
+    },
+    "titles": {
+      "original": "Chabbisodhana Sutta",
+      "english": "The Sixfold Purification"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Metaphysics of Experience. From the Buddha’s Teaching to the Abhidhamma_Noa Gal, 2003",
     "Ronkin_Early Buddhist Metaphysics"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pe 2"
+    },
+    "titles": {
+      "original": "Sāsanapaṭṭhānadutiyabhūmi"
+    },
+    "location": {
+      "section": "Peṭakopadesa (pe)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0520m.nrf1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

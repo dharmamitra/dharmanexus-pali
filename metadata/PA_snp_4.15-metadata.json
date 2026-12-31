@@ -17,5 +17,33 @@
     "Roots of Good and Evil_Nyanaponika Thera, 1978",
     "Encountering Buddhism. Western Psychology and Buddhist Teachings_ Seth Robert  Segall ed, 2003",
     "Perfections Leading to Enlightenment_Sujin Boriharnwanaket"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.15",
+      "pts": "Snp 182"
+    },
+    "titles": {
+      "original": "Attadaṇḍa Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

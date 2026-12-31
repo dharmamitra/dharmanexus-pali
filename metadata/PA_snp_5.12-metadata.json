@@ -14,5 +14,33 @@
     "Perfections Leading to Enlightenment_Sujin Boriharnwanaket",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Sutta-Nipata  New Translation from the Pali Canon_H  Saddhatissa,  2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 5.12",
+      "pts": "Snp 212"
+    },
+    "titles": {
+      "original": "Jatukaṇṇimāṇavapucchā"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

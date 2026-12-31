@@ -17,5 +17,33 @@
     "Early Buddhist Dhammakaya. Its Philosophical and Soteriological Significance_Chanida Jantrasrisalai, 2008",
     "Great Disciples of the Buddha. Their Lives, Their Works, Their Legacy_Nyanaponika Thera, Hellmuth Hecker, Bhikkhu Bodhi, 2003",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 70",
+      "pts": "MN i 473"
+    },
+    "titles": {
+      "original": "Kīṭāgiri Sutta",
+      "english": "At Kīṭāgiri"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

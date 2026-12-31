@@ -14,5 +14,33 @@
     "Group of Discourses (Sutta Nipata)_K. R. Norman, 1997-2001",
     "Earliest Buddhism and Madhyamaka_David Seyfort Ruegg and Lambert Schmithausen, ed , 1990_A",
     "Ideas and Meditative Practices of Early Buddhism_Tilmann Vetter,1988"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.8",
+      "pts": "Snp 161"
+    },
+    "titles": {
+      "original": "Pasūra Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

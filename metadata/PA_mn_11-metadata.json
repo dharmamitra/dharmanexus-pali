@@ -13,5 +13,32 @@
     "History of Buddhism in Ceylon. Anuradhapura period, 3d century BC-10th century AD_Walpola Rahula, 1956",
     "Buddhapada and the Bodhisattva Path_Analayo, 2017",
     "Bibliography of Translations from the Chinese Buddhist Canon into Western Languages_m. bingenheimer, 2018-"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 11",
+      "pts": "MN i 63"
+    },
+    "titles": {
+      "original": "Cūḷasīhanāda Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

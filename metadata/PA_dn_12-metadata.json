@@ -17,5 +17,32 @@
     "Study of the Connotation, Significance and Development of Resolve in Early Buddhism_Lim Hwee San (Shih You Xin), 2009",
     "Style and function. A study of dominant stylistic features of prose portions of Pali canonical sutta texts and their mnemonic function_Mark Allon, 1997",
     "Vedantic Buddhism of the Buddha. A Collection of Historical Texts_James George Jennings, 1948"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 12",
+      "pts": "DN i 224"
+    },
+    "titles": {
+      "original": "Lohicca Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0101m.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

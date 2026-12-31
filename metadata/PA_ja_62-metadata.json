@@ -16,5 +16,32 @@
     "Chinese Poetry and Prophecy. The Written Oracle in East Asia_Michel Strickmann and Bernhard faure, 2005",
     "Selected Papers on Pali Studies_Oskar von Hinüber, 1994",
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 62"
+    },
+    "titles": {
+      "original": "Aṇḍabhūtajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

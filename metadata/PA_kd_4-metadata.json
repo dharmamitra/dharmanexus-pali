@@ -10,5 +10,31 @@
   "reflit_sources": [
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979",
     "Earliest Vinaya and the Beginnings of Buddhist Literature_Frauwallner, 1956"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 4"
+    },
+    "titles": {
+      "original": "Pavāraṇākkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

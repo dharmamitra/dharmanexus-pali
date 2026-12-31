@@ -11,5 +11,32 @@
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979",
     "Kopi av Agganna-Sutta. Discourse on what is primary. Annotated Translation_Steven Collins, 1993, 2001",
     "Vinayavibhanga zum Bhiksupratimoksa der Sarvastivadins_Rosen, 1959"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pj2"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pārājika 2",
+      "english": "The training rule on stealing"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin01m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -19,5 +19,32 @@
     "Sacred biography in the Buddhist Traditions of South and Southeast Asia_Juliane Schober, ed., 1997",
     "Philosophy of Desire in the Buddhist Pali Canon_David Webster, 2005",
     "Buddhist Monastic Life According to the Texts of the Theravada Tradition_Mohan Wijayaratna, 1990"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 29",
+      "pts": "MN i 192"
+    },
+    "titles": {
+      "original": "Mahāsāropama Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

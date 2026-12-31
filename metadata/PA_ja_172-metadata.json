@@ -13,5 +13,32 @@
     "Buddha & His Disciples. Profiles and perspectives in self-discovery_Piyasilo Tan Beng Sin (Piya Tan), 2002, 2004",
     "Ajanta. History and Development. Vol, II, Arguments About Ajanta_Walter M. Spink, 2006",
     "Jataka. Stories of the Buddha’s Former Births III_E. B. Cowell, 1897"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 172"
+    },
+    "titles": {
+      "original": "Daddarajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

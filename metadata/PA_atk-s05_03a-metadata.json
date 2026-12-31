@@ -13,5 +13,31 @@
     "MacCormack_Buddhism and State in Seventeenth- Century Tibet_Cosmology and Theology in the Works of Sangyé Gyatso",
     "Analytical Study of Concept of Dhamma as Natural Law in Theravada_Phramaha Somphong Santacitto Phaengcharoen, 2549 (2006)",
     "Bull of a man. Images of Masculinity, Sex, and the Body in Indian Buddhism_John Powers, 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0503a"
+    },
+    "titles": {
+      "original": "Udāna-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

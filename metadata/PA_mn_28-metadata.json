@@ -17,5 +17,32 @@
     "Buddhist Poetry and Colonialism. Alagiyavanna and the Portuguese in Sri Lanka_Stephen C. Berkwitz, 2013",
     "Encountering Buddhism. Western Psychology and Buddhist Teachings_ Seth Robert  Segall ed, 2003",
     "Mindfulness of breathing. A practice guide and translations_Analayo, 2019"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 28",
+      "pts": "MN i 184"
+    },
+    "titles": {
+      "original": "Mahāhatthipadopama Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

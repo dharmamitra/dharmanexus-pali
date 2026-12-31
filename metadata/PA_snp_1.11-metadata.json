@@ -14,5 +14,33 @@
     "Perspectives on Satipatthana_Analayo, 2014",
     "Prakrit Dhammapada_BENIMADHAB BARUA, 1921",
     "Reappraisal of Kumarajiva’s Role in Medieval Chinese Buddhism…Tr. Text on ’Essential Explanation of Method of Dhyana’_Trung Huynh, 2011"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 1.11",
+      "pts": "Snp 34"
+    },
+    "titles": {
+      "original": "Vijaya Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

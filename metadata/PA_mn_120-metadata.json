@@ -19,5 +19,33 @@
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Study of Cetana and the Dynamics of Volition in Theravada Buddhism_Nalini Devdas_thesis, 2004",
     "Study of the Connotation, Significance and Development of Resolve in Early Buddhism_Lim Hwee San (Shih You Xin), 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 120",
+      "pts": "MN iii 99"
+    },
+    "titles": {
+      "original": "Saṅkhārupapatti Sutta",
+      "english": "Rebirth by Choice"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

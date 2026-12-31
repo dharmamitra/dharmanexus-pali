@@ -13,5 +13,33 @@
     "Collett_The study of women in early Indian Buddhism",
     "Buddhist Monastic Life According to the Texts of the Theravada Tradition_Mohan Wijayaratna, 1990 / Wijayaratna_Budd monastic life_ch 1",
     "Vedantic Buddhism of the Buddha. A Collection of Historical Texts_James George Jennings, 1948"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 5.5"
+    },
+    "titles": {
+      "original": "Nanduttarātherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

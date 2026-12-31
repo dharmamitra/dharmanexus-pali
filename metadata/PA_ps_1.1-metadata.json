@@ -13,5 +13,33 @@
     "Buddhist Forum_v4 (1994–96)",
     "Early Buddhist Theory of Knowledge_K.N. Jayatilleke, 1963",
     "Buddhist Conception of Omniscience_LAKSHUMAN PANDEY, 1972"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ps 1.1"
+    },
+    "titles": {
+      "original": "Ñāṇakathā"
+    },
+    "location": {
+      "section": "Paṭisambhidāmagga (ps)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0517m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "genre:sutra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

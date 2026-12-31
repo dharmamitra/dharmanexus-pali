@@ -16,5 +16,33 @@
     "Buddhist Deliverance. A Re-evaluation of the Relationship Between Samatha and Vipassana_Phramonchai Saitanaporn, 2009",
     "Modern school of Vipassana – a Buddhist tradition_Nora Melnikova, 2014",
     "Pressing Out Pure Honey. A Practitioner’s Study Guide (Majjhima Nikaya )_Sharda Rogell, 2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 149",
+      "pts": "MN iii 287"
+    },
+    "titles": {
+      "original": "Mahāsaḷāyatanika Sutta",
+      "english": "The Great Discourse on What Relates to the Six Sense Fields"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

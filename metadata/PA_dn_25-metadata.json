@@ -14,5 +14,32 @@
     "Felicitation Volume to NARADA MAHATHERA_Piyadassi Thera,ed., 1979_a",
     "Style and function. A study of dominant stylistic features of prose portions of Pali canonical sutta texts and their mnemonic function_Mark Allon, 1997",
     "Long Discourses of the Buddha. Digha nikaya_Maurice Walshe, 1987"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 25",
+      "pts": "DN iii 36"
+    },
+    "titles": {
+      "original": "Udumbarika Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

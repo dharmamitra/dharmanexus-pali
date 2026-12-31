@@ -15,5 +15,33 @@
     "Development of Pho ba Liturgy in Medieval Tibet_Mei Ching Hsuan, 2009",
     "Text And Context. Hermeneutical Study of Ways The Buddha Answers Questions_Ngoc Cuong Le, 2018",
     "Middle Length Discourses of the Buddha. Translation of the Majjhima Nikaya_Bhikkhu Nanamoli and Bhikkhu Bodhi, 1995"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 87",
+      "pts": "MN ii 106"
+    },
+    "titles": {
+      "original": "Piyajātika Sutta",
+      "english": "Born From the Beloved"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -13,5 +13,33 @@
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Study Of The Sarirarthagatha In The Yogacarabhumi_Hsu-feng Lee, 2017",
     "Origin of Buddhist Meditation_Alexander Wynne, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 5.14",
+      "pts": "Snp 214"
+    },
+    "titles": {
+      "original": "Udayamāṇavapucchā"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

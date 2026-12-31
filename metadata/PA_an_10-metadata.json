@@ -13,5 +13,29 @@
     "Great Disciples of the Buddha. Their Lives, Their Works, Their Legacy_Nyanaponika Thera, Hellmuth Hecker, Bhikkhu Bodhi, 2003",
     "Mindfully Facing Disease and Death_Analayo, 2016",
     "Semantics of Wholesomeness. Purification of Intention and…Immeasurables (appamanas)in Early Buddhist Thought_Giuliana Martini (Dhammadinna)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 10"
+    },
+    "titles": {
+      "original": "Dasakanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

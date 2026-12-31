@@ -15,5 +15,32 @@
     "Metaphor and Pedagogy in Early Buddhist Literature… Two Sutras from Senior Collection of Gandhai Manuscripts_JA Marino,  2017 ",
     "Reexamining Jhana. Towards a Critical Reconstruction of Early Buddhist Soteriology _Grzegorz Polak, 2011 ",
     "Studies in Agama Literature. With Special Reference to the Shorter Chinese Samyuktagama_Marcus Bingenheimer "
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 50",
+      "pts": "MN i 332"
+    },
+    "titles": {
+      "original": "Māratajjanīya Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

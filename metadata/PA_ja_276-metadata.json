@@ -11,5 +11,32 @@
     "Cariyapitaka_Richard Morris, 1882",
     "Disguises of the Demon. The Development of the Yaksa in Hinduism and Buddhism_Gail Hinich Sutherland, 1991",
     "Williams_Buddhism_Critical Concepts in Religious Studies-v7_South and South East Asia"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 276"
+    },
+    "titles": {
+      "original": "Garudhammajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

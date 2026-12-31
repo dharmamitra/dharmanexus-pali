@@ -14,5 +14,31 @@
     "Guide to Skillful Means. Reexamining the Netti-Pakarana’s Modes and Methods_Marian Winston Caudron, 2000",
     "Handbook of Pali Literature_Oskar von Hinüber, 1996",
     "Indian Buddhism. A Survey With Bibliographical Notes_Hajime Nakamura, 1980"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ne 36"
+    },
+    "titles": {
+      "original": "Nayasamuṭṭhāna"
+    },
+    "location": {
+      "section": "Netti (ne)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0519m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

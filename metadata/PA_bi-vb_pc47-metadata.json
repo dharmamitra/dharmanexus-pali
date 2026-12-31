@@ -13,5 +13,32 @@
     "Monastic Discipline for the Buddhist Nuns (Mahasamghika) _Akira Hirakawa, 1982",
     "Vorschriften fur die Buddhistische Nonnengemeinde im Vinaya Pitaka der Theravadin_Ute Hüsken, 1997",
     "Women in Early Indian Buddhism. Comparative Textual Studies_Alice Collett, ed., 2014_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bi-Vb Pc47"
+    },
+    "titles": {
+      "original": "Bhikkhunī Vibhaṅga Pācittiya 47",
+      "english": "Not relinquishing a communal robe"
+    },
+    "location": {
+      "section": "Bhikkhunī Vibhaṅga (bi-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

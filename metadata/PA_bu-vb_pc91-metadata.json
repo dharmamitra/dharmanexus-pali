@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Upalipariprcchasutra. Ein Text zur buddhistischen Ordensdisziplin_Valentina Stache-Rosen, 1984_x",
     "Vorschriften fur die Buddhistische Nonnengemeinde im Vinaya Pitaka der Theravadin_Ute Hüsken, 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pc91"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pācittiya 91",
+      "english": "Making an oversize rainy-season robe"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

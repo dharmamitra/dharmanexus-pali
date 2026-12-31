@@ -12,5 +12,31 @@
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979",
     "Earliest Vinaya and the Beginnings of Buddhist Literature_Frauwallner, 1956",
     "Survey of Vinaya Litterature_Prebish, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 8"
+    },
+    "titles": {
+      "original": "Cīvarakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

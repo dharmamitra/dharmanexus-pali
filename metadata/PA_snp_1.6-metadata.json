@@ -18,5 +18,32 @@
     "Buddhist Revival in Sri Lanka. Religious Tradition, Reinterpretation and Response_George D, Bond, 1988",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Walker_Unfolding Buddhism_Communal Scripts, Localized Translations, and the Work of the Dying in Cambodian Chanted Leporellos"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 1.6",
+      "pts": "Snp 18"
+    },
+    "titles": {
+      "original": "Parābhava Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

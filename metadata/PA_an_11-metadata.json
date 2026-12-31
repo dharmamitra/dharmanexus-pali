@@ -9,5 +9,29 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Pali literature. Including the canonical literature in Prakrit and Sanskrit of all the Hinayana schools of Buddhism_K. R Norman, 1983"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 11"
+    },
+    "titles": {
+      "original": "Ekādasakanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

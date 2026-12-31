@@ -7,5 +7,33 @@
   "filename": "PA_snp_5.19",
   "raw_metadata": "# Pārāyanānugītigāthā (Snp 5.19 (PTS Snp 219))\n\n**ID:** Snp 5.19 (PTS Snp 219)  \n**Section:** Suttanipāta (snp)  \n**Collection:** Sutta  \n**Title (Pali):** Pārāyanānugītigāthā  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0505m.mul4.xml](https://tipitaka.org/romn/cscd/s0505m.mul4.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Mentioned in: Cnd 4 Pārāyanānugītigāthā; Cnd 22 Pārāyanānugītigāthāniddesa\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 5.19",
+      "pts": "Snp 219"
+    },
+    "titles": {
+      "original": "Pārāyanānugītigāthā"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

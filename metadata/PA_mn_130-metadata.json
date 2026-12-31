@@ -16,5 +16,33 @@
     "Literature of the Personalists of Early Buddhism (Pudgalavadin)_Thich Thien Chau_1996",
     "Early History of Buddhism in Ceylon_E. W. Adikaram, 1946",
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 130",
+      "pts": "MN iii 178"
+    },
+    "titles": {
+      "original": "Devadūta Sutta",
+      "english": "Messengers of the Gods"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

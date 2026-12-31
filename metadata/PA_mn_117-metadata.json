@@ -16,5 +16,33 @@
     "Perspectives on Satipatthana_Analayo, 2014",
     "Satipatthana. The Direct Path to Realization_Analayo, 2003",
     "Translating Buddhist Chinese. Problems and prospects_Konrad Meisig, 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 117",
+      "pts": "MN iii 71"
+    },
+    "titles": {
+      "original": "Mahācattārīsaka Sutta",
+      "english": "The Great Forty"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

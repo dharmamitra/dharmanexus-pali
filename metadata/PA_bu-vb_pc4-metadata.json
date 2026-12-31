@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Buddha and five After-Centuries_Sukumar Dutt, 1957",
     "Clarke_Pārājika_the Myth of Permanent and Irrevocable Expulsion from the Buddhist Order"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pc4"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pācittiya 4",
+      "english": "Instructing a lay person to memorize the Teaching"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -18,5 +18,32 @@
     "Light of Wisdom. MEDITATION IN PA AUK FOREST MONASTERY _Pa Auk Sayadaw",
     "Requisites of Enlightenment. Bodhipakkhiya Dipani_Ledi Sayadaw, 2007 (1971)",
     "Religious World of Kirti Sri. Buddhism, Art and Politics of Late Medieval Sri Lanka_John Clifford Holt, 1996"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 509"
+    },
+    "titles": {
+      "original": "Hatthipālajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul14.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

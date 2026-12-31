@@ -16,5 +16,34 @@
     "Gombrich_Compassion as means to Nirvana in Early Buddhism",
     "Religious Belief and Practice among Sri Lankan Buddhistsin the UK_David Azzopardi, 2010",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 1.8",
+      "pts": "Snp 25"
+    },
+    "titles": {
+      "original": "Metta Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:prayer",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

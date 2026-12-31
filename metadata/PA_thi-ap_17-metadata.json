@@ -10,5 +10,33 @@
   "reflit_sources": [
     "Buddha & His Disciples. Profiles and perspectives in self-discovery_Piyasilo Tan Beng Sin (Piya Tan), 2002, 2004",
     "Skilling_Symbols On The Body Feet Hands Of Buddha_2"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thi-Ap 17"
+    },
+    "titles": {
+      "original": "Mahāpajāpatigotamītherīapadāna"
+    },
+    "location": {
+      "section": "Therīapadāna (thi-ap)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0510m2.mul15.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

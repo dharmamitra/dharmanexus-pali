@@ -14,5 +14,32 @@
     "Buddhist Approach to Environmental Crisis. UNDV Conference Volume, 2009",
     "Concept of Poverty in the Pall Canon_Mavis Lillian Fenn, 1994",
     "Skilling_Jātaka and Paññāsa-jātaka in South-East Asia"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 22"
+    },
+    "titles": {
+      "original": "Kukkurajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

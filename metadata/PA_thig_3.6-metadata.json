@@ -11,5 +11,33 @@
     "Book of Kindred Sayings. Samyukta Nikaya I_Mrs. Rhys Davids, 1917",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Women in Early Indian Buddhism. Comparative Textual Studies_Alice Collett, ed., 2014_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 3.6"
+    },
+    "titles": {
+      "original": "Sukkātherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,31 @@
     "In the Buddhas Words An Anthology of Discourses From the Pali Canon_Bhikkhu Bodhi 2005",
     "Allon_Introduction_The_Senior_Manuscripts",
     "Glass_Connected Discourses in Gandhāra"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 22"
+    },
+    "titles": {
+      "original": "Khandha Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0303m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

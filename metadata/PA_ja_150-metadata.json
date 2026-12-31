@@ -14,5 +14,32 @@
     "Heroic Sinners. Evil in Buddhist Narrative Literature_Lang Chen, 2015",
     "How Ajatasatru Was Reformed. Domestication of ’Ajase’ and Stories in Buddhist History_Michael RADICH, 2011",
     "Buddhist Approach to Environmental Crisis. UNDV Conference Volume, 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 150"
+    },
+    "titles": {
+      "original": "Sañjīvajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

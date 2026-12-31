@@ -16,5 +16,32 @@
     "Mindfulness of Breathing (Anapanasati)_Bhikkhu Nanamoli, 1952",
     "Numerical Discourses of the Buddha. A Complete Translation of the Anguttara Nikaya_Bhikkhu Bodhi, tr, 2012",
     "Pali Language and Literature_Kanai Lal Hazra, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kp 4",
+      "pts": "Kp 2"
+    },
+    "titles": {
+      "original": "Kumārapañhā"
+    },
+    "location": {
+      "section": "Khuddakapāṭha (kp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0501m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

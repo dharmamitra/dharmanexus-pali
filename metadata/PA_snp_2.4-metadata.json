@@ -17,5 +17,32 @@
     "Walker_Unfolding Buddhism_Communal Scripts, Localized Translations, and the Work of the Dying in Cambodian Chanted Leporellos",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Jatakanidanakatha. A critical study_Sean D. Gaffney,  2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.4",
+      "pts": "Snp 46"
+    },
+    "titles": {
+      "original": "Maṅgala Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

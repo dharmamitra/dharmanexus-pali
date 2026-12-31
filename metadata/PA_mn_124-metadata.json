@@ -11,5 +11,33 @@
     "Analayo_Genesis of the bodhisattva ideal",
     "Numerical Discourses of the Buddha. A Complete Translation of the Anguttara Nikaya_Bhikkhu Bodhi, tr, 2012",
     "Path of Purification. Visuddhimagga_ Bhadantacariya Buddhaghosa, Bhikkhu Nanamoli, tr, 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 124",
+      "pts": "MN iii 124"
+    },
+    "titles": {
+      "original": "Bākula Sutta",
+      "english": "With Bakkula"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,32 @@
     "Migot_long article about Śāriputra",
     "Early Development of Buddhism in the Red River Delta Basin, Jiaozhi…Sogdian-Jiaozhi Buddhist Monk Kang Senghui_Trung Huynh, 2016",
     "Ties That Bind. Maternal Imagery and Discourse in Indian Buddhism_Reiko Ohnuma, 2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 513"
+    },
+    "titles": {
+      "original": "Jayaddisajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul15.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

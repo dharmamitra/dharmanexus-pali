@@ -16,5 +16,33 @@
     "History of Indian Literature, Vol. VII Buddhist and Jaina, Fasc. 2 Pali Literature incl.. Prakrit.._Kenneth Roy Norman Jan Gonda, Ed",
     "STUDY OF TIIE CONCEPT OF CITTA AS DEPICTED IN TIIE PALI TIPITAKA_Bhikkhu T.M.T. NGUYEN VAN THUONG",
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 23",
+      "pts": "DN ii 316"
+    },
+    "titles": {
+      "original": "Pāyāsi Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

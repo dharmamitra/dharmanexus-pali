@@ -11,5 +11,31 @@
     "Buddhist Studies in honour of Walpola Rahula_Balasooriya et. al., ed (1980)",
     "Guide to Skillful Means. Reexamining the Netti-Pakarana’s Modes and Methods_Marian Winston Caudron, 2000",
     "Life and Work of Buddhaghosa_Bimala Charan Law,1923"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ne 37"
+    },
+    "titles": {
+      "original": "Sāsanapaṭṭhāna"
+    },
+    "location": {
+      "section": "Netti (ne)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0519m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

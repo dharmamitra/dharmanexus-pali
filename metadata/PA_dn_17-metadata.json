@@ -18,5 +18,33 @@
     "Analayo_Genesis of the bodhisattva ideal",
     "Escatological Background of Devotionalism in Buddhist China_Jane Nishi Goldstone, 1978",
     "Halkias_Luminous Bliss_Pure Land Literature in Tibet"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 17",
+      "pts": "DN ii 169"
+    },
+    "titles": {
+      "original": "Mahāsudassana Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

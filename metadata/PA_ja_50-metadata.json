@@ -14,5 +14,32 @@
     "Disguises of the Demon. The Development of the Yaksa in Hinduism and Buddhism_Gail Hinich Sutherland, 1991",
     "Haunting the Buddha. Indian Popular Religions and the Formation of Buddhism_Robert DeCaroli, 2004",
     "Readings from the Jatakas"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 50"
+    },
+    "titles": {
+      "original": "Dummedhajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

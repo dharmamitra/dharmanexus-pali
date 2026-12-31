@@ -14,5 +14,31 @@
     "GLOBAL RECOVERY. The Buddhist Perspective_symposium2010",
     "HISTORY OF EARLY CHINESE BUDDHISM. 1_Zenryu Tsukamoto, 1979_OCR",
     "Practicing the Jhanas. Traditional Concentration_Pa Auk Sayadaw, Stephen Snyder, Tina Rasmussen (2009)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 45"
+    },
+    "titles": {
+      "original": "Magga Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0305m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

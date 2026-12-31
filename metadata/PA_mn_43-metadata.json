@@ -18,5 +18,32 @@
     "Issues in Samatha and Vipasyana. Comparative Study of Buddhist Meditation_Ya-Chun Hung (Bhikkhuni Syinchen), 2010",
     "Modern school of Vipassana – a Buddhist tradition_Nora Melnikova, 2014",
     "Rehabilitating Momentariness. A Critical Revision of the Buddhist Doctrine of Momentariness_Itsuki Hayashi, 2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 43",
+      "pts": "MN i 292"
+    },
+    "titles": {
+      "original": "Mahāvedalla Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

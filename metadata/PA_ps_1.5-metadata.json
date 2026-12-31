@@ -10,5 +10,33 @@
   "reflit_sources": [
     "Collins_Nirvana and other Buddhist felicities",
     "Radich_The Mahāparinirvāṇa-mahāsūtra and the Emergence of Tathāgatagarbha Doctrine"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ps 1.5"
+    },
+    "titles": {
+      "original": "Vimokkhakathā"
+    },
+    "location": {
+      "section": "Paṭisambhidāmagga (ps)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0517m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "genre:sutra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,33 @@
     "Le Traite Grande Vertu De Sagesse_Étienne Lamotte, tr_V",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Study Of The Sarirarthagatha In The Yogacarabhumi_Hsu-feng Lee, 2017"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 5.2",
+      "pts": "Snp 197"
+    },
+    "titles": {
+      "original": "Ajitamāṇavapucchā"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

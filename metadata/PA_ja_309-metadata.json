@@ -13,5 +13,32 @@
     "Jataka Together with Its Commentary 3_ V. Fausböll, 1883",
     "Silk_Indian Buddhist Attitudes toward Outcastes_Rhetoric around caṇḍālas",
     "Social Dimensions of Early Buddhism_UMA CHAKRAVARTI, 1996"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 309"
+    },
+    "titles": {
+      "original": "Chavakajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

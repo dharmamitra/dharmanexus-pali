@@ -12,5 +12,32 @@
     "Jataka Together with Its Commentary 2_ V. Fausböll, 1879",
     "Two Sources of Indian Asceticism_Johannes Bronkhorst, 1998",
     "Buddhism Pagan period_WinThanTun, 2002"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 162"
+    },
+    "titles": {
+      "original": "Santhavajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

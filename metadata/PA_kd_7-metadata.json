@@ -14,5 +14,31 @@
     "Early History OF THE SPREAD OF BUDDHISM AND THE BUDDHIST SCHOOLS_NALINAKSHA DUTT",
     "Survey of Vinaya Litterature_Prebish, 1994",
     "How to behave. Buddhism and Modernity in Colonial Cambodia_Anne Ruth Hansen, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 7"
+    },
+    "titles": {
+      "original": "Kathinakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

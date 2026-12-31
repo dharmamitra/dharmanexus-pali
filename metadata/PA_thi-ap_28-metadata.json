@@ -9,5 +9,34 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Jataka Stories in Theravada Buddhism.  Narrating the Bodhisatta Path_Naomi Appleton,  2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thi-Ap 28"
+    },
+    "titles": {
+      "original": "Yasodharātherīapadāna"
+    },
+    "location": {
+      "section": "Therīapadāna (thi-ap)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0510m2.mul16.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

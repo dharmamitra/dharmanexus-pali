@@ -15,5 +15,34 @@
     "Indian Buddhism. A Survey With Bibliographical Notes_Hajime Nakamura, 1980",
     "Jatakanidanakatha. A critical study_Sean D. Gaffney,  2003",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 14",
+      "pts": "DN ii 1"
+    },
+    "titles": {
+      "original": "Mahāpadāna Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

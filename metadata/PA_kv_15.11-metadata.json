@@ -14,5 +14,33 @@
     "Nagarjuna in Context. Mahayana Buddhism and Early Indian Culture_Joseph Walser  2005",
     "Sautrantika Theory of Seeds (bija) Revisited… Ideological Continuity between Vasubandhu’s Theory of Seeds and Srilata-Darstantika Precedents_Changhwan Park, 2007",
     "Study of Cetana and the Dynamics of Volition in Theravada Buddhism_Nalini Devdas_thesis, 2004"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kv 15.11"
+    },
+    "titles": {
+      "original": "Kammūpacayakathā"
+    },
+    "location": {
+      "section": "Kathāvatthu (kv)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m3.mul22.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

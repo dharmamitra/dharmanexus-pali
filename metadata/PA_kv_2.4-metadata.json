@@ -15,5 +15,33 @@
     "Buddhism. Critical Concepts in Religious - Volume 2_Paul Williams_A",
     "Bhaviveka and His Buddhist Opponents. Ch. 4 and 5 of..Heart of the Middle Way (Madhyamakahrdayakarikah) _Malcolm David Eckel, 2008",
     "Buddhist Theory of Self-Cognition_Zhihua Yao, 2005_OCR"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kv 2.4"
+    },
+    "titles": {
+      "original": "Paravitāraṇakathā"
+    },
+    "location": {
+      "section": "Kathāvatthu (kv)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m3.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

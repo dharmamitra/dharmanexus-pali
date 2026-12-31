@@ -12,5 +12,31 @@
     "Einführung in die Buddhistische Philosophie_Amerbauer Martin, 2000",
     "Studies in Agama Literature. With Special Reference to the Shorter Chinese Samyuktagama_Marcus Bingenheimer",
     "Skilling_Theravādin literature in Tibetan translation"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 11"
+    },
+    "titles": {
+      "original": "Sakka Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0301m.mul10.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

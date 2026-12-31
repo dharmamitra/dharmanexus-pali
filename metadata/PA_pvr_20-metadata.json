@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Shan-Chien-P'i-P'o-Sha, Sanghabhadra's Chinese Samantapasadika (on Pali Vinaya)_P.V. Bapat and A. Hirakawa, TR., 1970"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pvr 20"
+    },
+    "titles": {
+      "original": "Sedamocanagāthā"
+    },
+    "location": {
+      "section": "Parivāra (pvr)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m4.mul16.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

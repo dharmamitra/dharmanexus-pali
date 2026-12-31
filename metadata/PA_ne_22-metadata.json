@@ -7,5 +7,31 @@
   "filename": "PA_ne_22",
   "raw_metadata": "# Yuttihārasampāta (Ne 22)\n\n**ID:** Ne 22  \n**Section:** Netti (ne)  \n**Collection:** Sutta  \n**Title (Pali):** Yuttihārasampāta  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0519m.mul3.xml](https://tipitaka.org/romn/cscd/s0519m.mul3.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Mentioned in: UV 31 Cittavarga; Ne 10 Āvaṭṭahāravibhaṅga; Ne 35 Samāropanahārasampāta; T 212.32 心意品第三十二; T 213.31 法集要頌經護心品第三十一; Uv Kg 31 The Mind; Ud 4.2 (PTS Ud 37) Uddhata Sutta\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ne 22"
+    },
+    "titles": {
+      "original": "Yuttihārasampāta"
+    },
+    "location": {
+      "section": "Netti (ne)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0519m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

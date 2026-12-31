@@ -13,5 +13,31 @@
     "Shan-Chien-P'i-P'o-Sha, Sanghabhadra's Chinese Samantapasadika (on Pali Vinaya)_P.V. Bapat and A. Hirakawa, TR., 1970",
     "Earliest Vinaya and the Beginnings of Buddhist Literature_Frauwallner, 1956",
     "Survey of Vinaya Literature Vol.1_Charles S. Prebish, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 5"
+    },
+    "titles": {
+      "original": "Cammakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

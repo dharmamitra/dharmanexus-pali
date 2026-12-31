@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "BUDDHIST MEDITATION. An anthology of texts from the Pali canon_Sarah Shaw, 2006"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 45 (It 2.18 PTS It 39)"
+    },
+    "titles": {
+      "original": "Paṭisallāna Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

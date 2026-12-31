@@ -17,5 +17,32 @@
     "Embodying the Dharma. Buddhist Relic Veneration in Asia_David Germano, Kevin Trainor, 2004",
     "Image Problems.The Origin and Development of the Buddha's Image in Early South Asia_Robert DeCaroli, 2015_OCR",
     "Handbook of Pali Literature_Oskar von Hinüber, 1996"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 479"
+    },
+    "titles": {
+      "original": "Kāliṅgabodhijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul12.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -9,5 +9,30 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Buddhist Path to Awakening A Study of the Bodhi-Pakkhiya Dhamma_R M Gethin 2001(1992)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ps 3.4"
+    },
+    "titles": {
+      "original": "Vivekakathā"
+    },
+    "location": {
+      "section": "Paṭisambhidāmagga (ps)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0517m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

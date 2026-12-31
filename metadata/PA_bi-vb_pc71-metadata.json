@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Bodhi_The Revival of Bhikkhunī Ordination in the Theravāda Tradition",
     "Vorschriften fur die Buddhistische Nonnengemeinde im Vinaya Pitaka der Theravadin_Ute Hüsken, 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bi-Vb Pc71"
+    },
+    "titles": {
+      "original": "Bhikkhunī Vibhaṅga Pācittiya 71",
+      "english": "Ordaining an unmarried woman under twenty"
+    },
+    "location": {
+      "section": "Bhikkhunī Vibhaṅga (bi-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

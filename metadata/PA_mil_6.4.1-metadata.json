@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Handbook of Pali Literature_Oskar von Hinüber, 1996",
     "Philosophy and its Development in Nikayas and Abhidhamma_UMIMARO WATANABE, 1983"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Mil 6.4.1"
+    },
+    "titles": {
+      "original": "Anumānapañha"
+    },
+    "location": {
+      "section": "Milindapañha (mil)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0518m.nrf3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

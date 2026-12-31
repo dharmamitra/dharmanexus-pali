@@ -15,5 +15,31 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Williams_Buddhism_Critical Concepts in Religious Studies-v2_Theravada",
     "Studies in Agama Literature. With Special Reference to the Shorter Chinese Samyuktagama_Marcus Bingenheimer"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 9"
+    },
+    "titles": {
+      "original": "Vana Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0301m.mul8.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

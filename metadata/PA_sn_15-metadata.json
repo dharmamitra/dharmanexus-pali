@@ -15,5 +15,31 @@
     "Guide Through the Abhidhamma Pitaka & Paticca-Samuppada, Doctr. of Dep. orig_NYANATILOKA MAHÁTHERA, 1938, 1957, 2007",
     "King Asoka and Buddhism. Historical and Literary Studies_Richard Gombrich, Ananda Guruge, Romila Thaper, N.A. Jayawickrama, John Strong, 1994",
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 15"
+    },
+    "titles": {
+      "original": "Anamatagga Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0302m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

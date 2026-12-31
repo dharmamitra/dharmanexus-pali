@@ -15,5 +15,34 @@
     "Gilgit manuscript of Sanghabhedavastu (Mulasarvastivadin). Part I_Raniero Gnoli, 1977",
     "Pali literature. Including the canonical literature in Prakrit and Sanskrit of all the Hinayana schools of Buddhism_K. R Norman, 1983",
     "Skilling_Eṣā agrā_Images of Nuns in (Mūla-)Sarvāstivādin Literature"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 81",
+      "pts": "MN ii 45"
+    },
+    "titles": {
+      "original": "Ghaṭikāra Sutta",
+      "english": "With Ghaṭīkāra"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

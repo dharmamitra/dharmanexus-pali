@@ -16,5 +16,29 @@
     "Right View, Red Rust, and White Bones. A Reexamination of Buddhist Teachings on Female Inferiority_Allison A. Goodwin_JBE_19.2012",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen",
     "Translating Buddhist Chinese. Problems and prospects_Konrad Meisig, 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 7"
+    },
+    "titles": {
+      "original": "Sattakanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

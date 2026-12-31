@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Satipatthana. The Direct Path to Realization_Analayo, 2006",
     "Direkte Weg der Achtsamkeit, Satipatthana_Analayo, 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ps 3.8"
+    },
+    "titles": {
+      "original": "Satipaṭṭhānakathā"
+    },
+    "location": {
+      "section": "Paṭisambhidāmagga (ps)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0517m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

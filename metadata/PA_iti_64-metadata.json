@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "BEYOND ENLIGHTENMENT. Buddhism, religion, modernity_Richard S. Cohen, 2006"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 64 (It 3.15 PTS It 54)"
+    },
+    "titles": {
+      "original": "Duccarita Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

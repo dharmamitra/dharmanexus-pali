@@ -12,5 +12,31 @@
     "Book of Kindred Sayings. Samyukta Nikaya III_Mrs. Rhys Davids, 1924",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Buddhist Sects in India_Nalinaksha Dutt, 1978"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 31"
+    },
+    "titles": {
+      "original": "Gandhabbakāya Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0303m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

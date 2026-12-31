@@ -11,5 +11,32 @@
     "Jataka Together with Its Commentary 3_ V. Fausböll, 1883",
     "Vedantic Buddhism of the Buddha. A Collection of Historical Texts_James George Jennings, 1948",
     "Perfections Leading to Enlightenment_Sujin Boriharnwanaket"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 411"
+    },
+    "titles": {
+      "original": "Susīmajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Buddhaghosuppatti. Historical Romance of Rise and Career of Buddhaghosa_James Gray-1892"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk Vin02a4"
+    },
+    "titles": {
+      "original": "Parivāra-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Vinayapiṭake (Dutiyo bhāgo) (atk-vin02)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Vinaya",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

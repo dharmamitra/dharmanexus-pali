@@ -7,5 +7,32 @@
   "filename": "PA_cnd_21",
   "raw_metadata": "# Pārāyanatthutigāthāniddesa (Cnd 21)\n\n**ID:** Cnd 21  \n**Section:** Cūḷaniddesa (cnd)  \n**Collection:** Sutta  \n**Title (Pali):** Pārāyanatthutigāthāniddesa  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0516m.mul1.xml](https://tipitaka.org/romn/cscd/s0516m.mul1.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Passage-level parallels: Mnd 16 Sāriputtasuttaniddesa; Ps 1.3 Ānāpānassatikathā\n- Mentioned in: Snp 5.18 (PTS Snp 218) Pārāyanatthutigāthā; Cnd 3 Pārāyanatthutigāthā\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cnd 21"
+    },
+    "titles": {
+      "original": "Pārāyanatthutigāthāniddesa"
+    },
+    "location": {
+      "section": "Cūḷaniddesa (cnd)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0516m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

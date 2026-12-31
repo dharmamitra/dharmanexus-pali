@@ -9,5 +9,33 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "PA_thi-ap_40 dossier"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thi-Ap 40"
+    },
+    "titles": {
+      "original": "Pesalātherīapadāna"
+    },
+    "location": {
+      "section": "Therīapadāna (thi-ap)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0510m2.mul17.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

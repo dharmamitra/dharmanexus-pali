@@ -14,5 +14,33 @@
     "Wynne_The origin of Buddhist meditation / Origin of Buddhist Meditation_Alexander Wynne, 2007",
     "Pudgalavada Buddhism. The Reality of the Indeterminate Self_Leonard C.D.C. Priestley, 1999",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 5.7",
+      "pts": "Snp 205"
+    },
+    "titles": {
+      "original": "Upasīvamāṇavapucchā"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -7,5 +7,32 @@
   "filename": "PA_mil_3.1.5",
   "raw_metadata": "# Pabbajjapañha (Mil 3.1.5)\n\n**ID:** Mil 3.1.5  \n**Section:** Milindapañha (mil)  \n**Collection:** Sutta  \n**Title (Pali):** Pabbajjapañha  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0518m.nrf1.xml](https://tipitaka.org/romn/cscd/s0518m.nrf1.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Passage-level parallels: T 1670b 2.5 2.5 The Aim of Spiritual Life\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Mil 3.1.5"
+    },
+    "titles": {
+      "original": "Pabbajjapañha"
+    },
+    "location": {
+      "section": "Milindapañha (mil)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0518m.nrf1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

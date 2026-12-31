@@ -17,5 +17,33 @@
     "Women in Early Indian Buddhism. Comparative Textual Studies_Alice Collett, ed., 2014_a",
     "Hidden Lamp. Stories from 25 Centuries of Awakened Women_Zenshin Florence Caplow, Reigetsu Susan Moon, Zoketsu Norman Fischer, 2013",
     "Williams_Buddhism_Critical Concepts in Religious Studies-v7_South and South East Asia"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 5.10"
+    },
+    "titles": {
+      "original": "Paṭācārātherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

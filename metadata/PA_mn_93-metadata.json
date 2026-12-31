@@ -18,5 +18,33 @@
     "Cuevas_Towards a Conceptual History of the Buddhist Antarābhava",
     "Langenberg_Childbirth in MY sūtras",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 93",
+      "pts": "MN ii 147"
+    },
+    "titles": {
+      "original": "Assalāyana Sutta",
+      "english": "With Assalāyana"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

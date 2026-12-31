@@ -16,5 +16,32 @@
     "Readings from the Jatakas",
     "Constituting Communities. Theravada..Religious Cultures of S & SE Asia_ John Clifford Holt, Jacob N. Kinnard, Jonathan S. Walters, 2003_a",
     "Impact of the Abhayagiri Practices on Development of Theravada Buddhism in Sri Lanka _Rangama Chandawimala Thero"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 243"
+    },
+    "titles": {
+      "original": "Guttilajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

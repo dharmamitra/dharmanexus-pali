@@ -17,5 +17,33 @@
     "Buddhist Women Across Cultures_Karma Lekshe Tsomo, 1999",
     "Abhidhamma in Daily Life_Nina Van Gorkom, 2009",
     "Buddhist Monastic Life According to the Texts of the Theravada Tradition_Mohan Wijayaratna, 1990"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 3.5"
+    },
+    "titles": {
+      "original": "Ubbiritherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

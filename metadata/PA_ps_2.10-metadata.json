@@ -11,5 +11,33 @@
     "Ronkin_Early Buddhist Metaphysics",
     "Concept and Reality in Early Buddhist Thought. Papanca and Papanca-Sanna-Sankha (prapanca)_Katukurunde Nanananda, 1971 (2012)",
     "Stanley_Canons of Tibetan Buddhism in the Context of a Pan-Asian Paradigm_diss"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ps 2.10"
+    },
+    "titles": {
+      "original": "Suññakathā"
+    },
+    "location": {
+      "section": "Paṭisambhidāmagga (ps)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0517m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "genre:sutra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

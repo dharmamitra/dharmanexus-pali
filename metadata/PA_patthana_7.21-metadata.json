@@ -7,5 +7,32 @@
   "filename": "PA_patthana_7.21",
   "raw_metadata": "# Ajjhattārammaṇattika (Patthana 7.21)\n\n**ID:** Patthana 7.21  \n**Section:** Patthana (patthana)  \n**Collection:** Abhidhamma  \n**Title (Pali):** Ajjhattārammaṇattika  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/abh03m11.mul2.xml](https://tipitaka.org/romn/cscd/abh03m11.mul2.xml)\n\n## AI-generated Overview (from reference literature)\n\n*This overview was drafted by an AI model from the cited scholarship and catalog data and may contain errors; verify against the sources before relying on it.*\n\nThe *Ajjhattārammaṇattika* is an Abhidhamma text cataloged as section 7.21 of the *Paṭṭhāna*, the monumental final treatise of the Pali Abhidhamma Piṭaka. The text belongs to the triad (*tika*) analytical structures within the *Paṭṭhāna*, examining conditional relations based on the classification of internal objects (*ajjhattārammaṇa*).\n\nThe provided dossier includes no specific mentions, translations, or studies in modern secondary literature.\n\n*No discussion of this text was found in the reference-literature corpus; the overview relies on catalog data.*\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Patthana 7.21"
+    },
+    "titles": {
+      "original": "Ajjhattārammaṇattika"
+    },
+    "location": {
+      "section": "Patthana (patthana)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m11.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

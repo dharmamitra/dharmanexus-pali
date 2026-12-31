@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Buddhism and Jainism_K. T. S. Sarao, Jeffery D. Long, eds., 2017",
     "Vinaya Pitaka vol 2 - Suttavibhanga_I.B Horner"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Np3"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Nissaggiya Pācittiya 3",
+      "english": "Keeping extra robe-cloth beyond a month"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin01m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

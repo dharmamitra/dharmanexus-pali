@@ -7,5 +7,33 @@
   "filename": "PA_ps_2.1",
   "raw_metadata": "# Yuganaddhakathā (Ps 2.1)\n\n**ID:** Ps 2.1  \n**Section:** Paṭisambhidāmagga (ps)  \n**Collection:** Sutta  \n**Title (Pali):** Yuganaddhakathā  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0517m.mul1.xml](https://tipitaka.org/romn/cscd/s0517m.mul1.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Mentioned in: AN 4.170 Yuganaddhasutta; SA 560 度量\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ps 2.1"
+    },
+    "titles": {
+      "original": "Yuganaddhakathā"
+    },
+    "location": {
+      "section": "Paṭisambhidāmagga (ps)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0517m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "genre:sutra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -7,5 +7,33 @@
   "filename": "PA_thig_1.14",
   "raw_metadata": "# Sumanātherīgāthā (Thig 1.14)\n\n**ID:** Thig 1.14  \n**Section:** Therīgāthā (thig)  \n**Collection:** Sutta  \n**Title (Pali):** Sumanātherīgāthā  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0509m.mul0.xml](https://tipitaka.org/romn/cscd/s0509m.mul0.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 1.14"
+    },
+    "titles": {
+      "original": "Sumanātherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

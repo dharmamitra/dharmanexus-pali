@@ -7,5 +7,32 @@
   "filename": "PA_anya-e12_05n",
   "raw_metadata": "# Sihaḷa-gantha-saṅgaho Dhātuvaṃso (Anya E1205n)\n\n**ID:** Anya E1205n  \n**Section:** Sihaḷa-gantha-saṅgaho (anya-e12)  \n**Collection:** Anya  \n**Title (Pali):** Sihaḷa-gantha-saṅgaho Dhātuvaṃso  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/](https://tipitaka.org/romn/)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": null,
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Anya E1205n"
+    },
+    "titles": {
+      "original": "Sihaḷa-gantha-saṅgaho Dhātuvaṃso"
+    },
+    "location": {
+      "section": "Sihaḷa-gantha-saṅgaho (anya-e12)"
+    },
+    "edition": {
+      "collection": "Anya",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:history",
+      "genre:narrative",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,32 @@
     "Jataka Together with Its Commentary 4_ V. Fausböll, 1887",
     "Paramis paramitas in Theravada and Mahayana_WAR YAR MEIN DA, 2015",
     "Ties That Bind. Maternal Imagery and Discourse in Indian Buddhism_Reiko Ohnuma, 2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 505"
+    },
+    "titles": {
+      "original": "Somanassajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul14.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

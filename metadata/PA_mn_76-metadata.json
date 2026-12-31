@@ -15,5 +15,33 @@
     "Buddhist Philosophy. A Historical Analysis_David J. Kalupahana_1976",
     "Omniscience and Rhetoric of Reason. Santaraksita and Kamalasila on Rationality, Argumentation, and Religious Authority_Sara L. McClintock, 2010",
     "Middle Length Discourses of the Buddha. Translation of the Majjhima Nikaya_Bhikkhu Nanamoli and Bhikkhu Bodhi, 1995"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 76",
+      "pts": "MN i 513"
+    },
+    "titles": {
+      "original": "Sandaka Sutta",
+      "english": "With Sandaka"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

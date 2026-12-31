@@ -7,5 +7,33 @@
   "filename": "PA_thag_5.7",
   "raw_metadata": "# Gayākassapattheragāthā (Thag 5.7)\n\n**ID:** Thag 5.7  \n**Section:** Theragāthā (thag)  \n**Collection:** Sutta  \n**Title (Pali):** Gayākassapattheragāthā  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0508m.mul4.xml](https://tipitaka.org/romn/cscd/s0508m.mul4.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thag 5.7"
+    },
+    "titles": {
+      "original": "Gayākassapattheragāthā"
+    },
+    "location": {
+      "section": "Theragāthā (thag)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0508m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

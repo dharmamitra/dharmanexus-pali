@@ -15,5 +15,33 @@
     "Holz_The Bhadrakarātrī-sūtra_Apotropaic Scriptures in Early Indian Buddhism",
     "Early History of Buddhism in Ceylon_E. W. Adikaram, 1946",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kp 3",
+      "pts": "Kp 2"
+    },
+    "titles": {
+      "original": "Dvattiṁsākāra"
+    },
+    "location": {
+      "section": "Khuddakapāṭha (kp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0501m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,32 @@
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Sharf_Early Buddhist Accounts of Non-conceptual Sense Perception",
     "Etudes bouddhiques offertes a Jacques May a l'occasion de son soixante cinquieme anniversaire_Tillemans, ed.,1992"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 11",
+      "pts": "DN i 211"
+    },
+    "titles": {
+      "original": "Kevaṭṭa Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0101m.mul10.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

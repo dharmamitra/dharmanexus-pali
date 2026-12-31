@@ -17,5 +17,32 @@
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Uighur Buddhist Literature_Johan Elverskog, 1997",
     "Bibliography_tib_skt_philology_Dan Martin, 2006"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 528"
+    },
+    "titles": {
+      "original": "Mahābodhijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

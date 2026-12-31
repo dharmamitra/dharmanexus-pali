@@ -7,5 +7,32 @@
   "filename": "PA_thag_1.97",
   "raw_metadata": "# Tissattheragāthā (Thag 1.97)\n\n**ID:** Thag 1.97  \n**Section:** Theragāthā (thag)  \n**Collection:** Sutta  \n**Title (Pali):** Tissattheragāthā  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0508m.mul0.xml](https://tipitaka.org/romn/cscd/s0508m.mul0.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Passage-level parallels: Ja 539 Mahājanakajātaka; Thag 16.7 Kāḷigodhāputtabhaddiyattheragāthā\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thag 1.97"
+    },
+    "titles": {
+      "original": "Tissattheragāthā"
+    },
+    "location": {
+      "section": "Theragāthā (thag)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0508m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

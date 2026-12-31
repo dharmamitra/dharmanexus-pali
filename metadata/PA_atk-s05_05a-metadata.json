@@ -16,5 +16,31 @@
     "Violence and the world's religious traditions. Introduction_Michael K. Jerryson, Mark Juergensmeyer, Margo Kitts, 2017",
     "Divine Revelation in Pali Buddhism_Peter Masefield, 1979, 1994",
     "Buddhism. Guide to a Happy Life_Phra Maha Singhathon Narasabho, 1971"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0505a"
+    },
+    "titles": {
+      "original": "Suttanipāta-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

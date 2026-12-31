@@ -13,5 +13,33 @@
     "Head, Eyes, Flesh and Blood. Giving Away the Body in Indian Buddhist Literature_Reiko Ohnuma,2007",
     "Ohnuma_Internal and External Opposition to the Bodhisattva's Gift of His Body",
     "Ohnuma_dissertation"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cp 10"
+    },
+    "titles": {
+      "original": "Sasapaṇḍitacariya"
+    },
+    "location": {
+      "section": "Cariyāpiṭaka (cp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0512m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

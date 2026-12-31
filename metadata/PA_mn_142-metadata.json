@@ -18,5 +18,33 @@
     "Ties That Bind. Maternal Imagery and Discourse in Indian Buddhism_Reiko Ohnuma, 2012",
     "The Bajaur collection- A new collection of Kharoṣṭhī manuscripts",
     "Women in Early Indian Buddhism. Comparative Textual Studies_Alice Collett, ed., 2014_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 142",
+      "pts": "MN iii 253"
+    },
+    "titles": {
+      "original": "Dakkhiṇāvibhaṅga Sutta",
+      "english": "The Analysis of Religious Donations"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

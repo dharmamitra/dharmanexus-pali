@@ -13,5 +13,33 @@
     "Abhidhamma Studies. Buddhist Explorations of Consciousness and Time_Nyanaponika,Bodhi,2012",
     "Metaphysics of Experience. From the Buddha’s Teaching to the Abhidhamma_Noa Gal, 2003",
     "Ronkin_Early Buddhist Metaphysics"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika Abh01t"
+    },
+    "titles": {
+      "original": "Dhammasaṅgaṇī-mūlaṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Dhammasaṅgaṇī-mūlaṭīkā (tika-abh01)"
+    },
+    "edition": {
+      "collection": "Tika-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

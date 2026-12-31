@@ -13,5 +13,33 @@
     "Jatakanidanakatha. A critical study_Sean D. Gaffney,  2003",
     "Buddhist Commetarial Literature_L. R. Goonesekere, 1967",
     "Analytical Study of Concept of Dhamma as Natural Law in Theravada_Phramaha Somphong Santacitto Phaengcharoen, 2549 (2006)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0510a"
+    },
+    "titles": {
+      "original": "Apadāna-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:commentary",
+      "genre:narrative",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

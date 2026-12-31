@@ -7,5 +7,32 @@
   "filename": "PA_pv_45",
   "raw_metadata": "# Gaṇapetavatthu (Pv 45)\n\n**ID:** Pv 45  \n**Section:** Petavatthu (pv)  \n**Collection:** Sutta  \n**Title (Pali):** Gaṇapetavatthu  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0507m.mul3.xml](https://tipitaka.org/romn/cscd/s0507m.mul3.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pv 45"
+    },
+    "titles": {
+      "original": "Gaṇapetavatthu"
+    },
+    "location": {
+      "section": "Petavatthu (pv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0507m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

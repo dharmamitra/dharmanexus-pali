@@ -14,5 +14,33 @@
     "Reexamining Jhana. Towards a Critical Reconstruction of Early Buddhist Soteriology _Grzegorz Polak, 2011",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Truth of Rebirth And Why it Matters for Buddhist Practice_Thanissaro Bhikkhu, 2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 106",
+      "pts": "MN ii 261"
+    },
+    "titles": {
+      "original": "Āneñjasappāya Sutta",
+      "english": "Conducive to the Imperturbable"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

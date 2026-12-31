@@ -12,5 +12,32 @@
     "Imagining a Place for Buddhism. Literary Culture and Religious Community in Tamil-Speaking South India_ANNE E. MONIUS, 2001",
     "Paramis paramitas in Theravada and Mahayana_WAR YAR MEIN DA, 2015",
     "Popular Buddhist Texts from Nepal_ Narratives and Rituals of Newar Buddhism_Todd Thornton Lewis, Labh Ratna Tuladha, 2000"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 442"
+    },
+    "titles": {
+      "original": "Saṅkhajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

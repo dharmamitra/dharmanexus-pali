@@ -7,5 +7,33 @@
   "filename": "PA_kv_16.5",
   "raw_metadata": "# Rūpaṁhetūtikathā (Kv 16.5)\n\n**ID:** Kv 16.5  \n**Section:** Kathāvatthu (kv)  \n**Collection:** Abhidhamma  \n**Title (Pali):** Rūpaṁhetūtikathā  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/abh03m3.mul23.xml](https://tipitaka.org/romn/cscd/abh03m3.mul23.xml)\n\n## AI-generated Overview (from reference literature)\n\n*This overview was drafted by an AI model from the cited scholarship and catalog data and may contain errors; verify against the sources before relying on it.*\n\nThe *Rūpaṁhetūtikathā* (Kv 16.5) is a debate section located in the sixteenth chapter (*vagga*) of the *Kathāvatthu*, belonging to the Abhidhamma Piṭaka of the Pali Canon. As indicated by its title, the discourse centers on a doctrinal debate regarding whether material form (*rūpa*) can be considered a root condition or cause (*hetu*).\n\n*No discussion of this text was found in the reference-literature corpus; the overview relies on catalog data.*\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kv 16.5"
+    },
+    "titles": {
+      "original": "Rūpaṁhetūtikathā"
+    },
+    "location": {
+      "section": "Kathāvatthu (kv)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m3.mul23.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

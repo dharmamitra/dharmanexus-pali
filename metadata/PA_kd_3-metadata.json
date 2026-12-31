@@ -13,5 +13,31 @@
     "Earliest Vinaya and the Beginnings of Buddhist Literature_Frauwallner, 1956",
     "Horner_Book of the Discipline (Vinaya-Pitaka). Vol. VI",
     "History of Indian Literature, Vol. VII Buddhist and Jaina, Fasc. 2 Pali Literature incl.. Prakrit.._Kenneth Roy Norman Jan Gonda, Ed"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 3"
+    },
+    "titles": {
+      "original": "Vassūpanāyikakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,33 @@
     "Santideva and the Madhyamika. Prajnaparamita-pariccheda of Bodhicaryavatara_Michael Jay SWEET, 1977",
     "Silk_Indian Buddhist Attitudes toward Outcastes_Rhetoric around caṇḍālas",
     "Sutta-Nipata  New Translation from the Pali Canon_H  Saddhatissa,  2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 1.7",
+      "pts": "Snp 21"
+    },
+    "titles": {
+      "original": "Vasala Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

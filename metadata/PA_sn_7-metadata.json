@@ -15,5 +15,31 @@
     "Meditator’s Life of the Buddha_Analayo, 2017",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen",
     "International Conference on Tipitaka-Studies-ICTS, 2017"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 7"
+    },
+    "titles": {
+      "original": "Brāhmaṇa Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0301m.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

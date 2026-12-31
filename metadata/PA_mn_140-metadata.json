@@ -17,5 +17,33 @@
     "Jatakanidanakatha. A critical study_Sean D. Gaffney,  2003",
     "Modern school of Vipassana – a Buddhist tradition_Nora Melnikova, 2014",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 140",
+      "pts": "MN iii 237"
+    },
+    "titles": {
+      "original": "Dhātuvibhaṅga Sutta",
+      "english": "The Analysis of the Elements"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

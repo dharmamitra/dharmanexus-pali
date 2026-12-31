@@ -15,5 +15,33 @@
     "Hindu, Buddhist and Daoist Meditation. Cultural Histories_Halvor Eifring (ed), 2014",
     "Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya_Bhikkhu Bodhi 2003_x",
     "Chiasmus in Early Prajnaparamita. ..Hermeneutics in an Early Mahayana Sutra_Shi Huifeng -  M B Orsborn, 2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 139",
+      "pts": "MN iii 230"
+    },
+    "titles": {
+      "original": "Araṇavibhaṅga Sutta",
+      "english": "The Analysis of No Strife"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

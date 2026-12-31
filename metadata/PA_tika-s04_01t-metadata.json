@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "On Bodhisattva Path in Gandhara...Fragment 4 and 11 from Bajaur Collection of Kharosthi Manuscripts_Andrea Schlosser, 2016"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika S0401t"
+    },
+    "titles": {
+      "original": "Aṅguttaranikāye Ekakanipāta-ṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Aṅguttaranikāya (tika-s04)"
+    },
+    "edition": {
+      "collection": "Tika-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

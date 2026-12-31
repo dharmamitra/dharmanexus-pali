@@ -11,5 +11,32 @@
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933",
     "From Perdition to Awakening. Study of Legends of the Salvation of the Patricide Ajatasatru in Indian Buddhism_Juan Wu, 2012",
     "Buddha & His Disciples. Profiles and perspectives in self-discovery_Piyasilo Tan Beng Sin (Piya Tan), 2002, 2004"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 530"
+    },
+    "titles": {
+      "original": "Saṅkiccajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

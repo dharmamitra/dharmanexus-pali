@@ -15,5 +15,31 @@
     "Issues in Samatha and Vipasyana. Comparative Study of Buddhist Meditation_Ya-Chun Hung (Bhikkhuni Syinchen), 2010",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Three Gateways to Liberation. Essay in Buddhist Theological Hermeneutics_DY Miracapillo"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 40"
+    },
+    "titles": {
+      "original": "Moggallāna Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0304m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

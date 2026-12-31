@@ -12,5 +12,32 @@
     "Jataka Together with Its Commentary 4_ V. Fausböll, 1887",
     "Buddhist Legends. Dhammapada Commentary.Vol1_Eugene W. Burlingame, 1921",
     "Digitalisierte Werke Auf Dem Felde Der Indologie-28-06-2010_Peter Wyyzilic and Daniel-Stender,Ed., 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 497"
+    },
+    "titles": {
+      "original": "Mātaṅgajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul14.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -18,5 +18,33 @@
     "Sautrantika Theory of Seeds (bija) Revisited… Ideological Continuity between Vasubandhu’s Theory of Seeds and Srilata-Darstantika Precedents_Changhwan Park, 2007",
     "Somatics of Liberation. Ideas about Embodiment in Buddhism from its Origin to 5.c_Michael David Radich, 2007_OCR",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 64",
+      "pts": "MN i 432"
+    },
+    "titles": {
+      "original": "Mahāmālukya Sutta",
+      "english": "The Longer Discourse With Māluṅkya"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

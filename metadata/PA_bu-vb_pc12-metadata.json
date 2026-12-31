@@ -11,5 +11,32 @@
     "Buddha & His Disciples. Profiles and perspectives in self-discovery_Piyasilo Tan Beng Sin (Piya Tan), 2002, 2004",
     "Maha Parinibbana Sutta_Piya Tan, 2004, 2008",
     "Samyutta Nikaya---The Grouped Discourses_incrediblebuddha"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pc12"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pācittiya 12",
+      "english": "Speaking evasively"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -18,5 +18,32 @@
     "Buddhist art religion and society at Amaravati_Francis N. J., 2002",
     "Few Good Women. Study of Liu Du Ji Jing (..Six Perfections)..Literary, Artistic and Gender Perspectives (Jataka)_Ching-mei Shyu, 2008",
     "Mandhatar, the Universal Monarch, and Meaning of Representations of Cakravartin in Amaravati School.. Kanaganahalli Stupa_Monitca zin"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 258"
+    },
+    "titles": {
+      "original": "Mandhātujātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

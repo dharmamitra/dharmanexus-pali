@@ -15,5 +15,33 @@
     "Reference Table of Pali Literature_Bhikkhu Nyanatusita, 2008",
     "History of Buddhism in Ceylon. Anuradhapura period, 3d century BC-10th century AD_Walpola Rahula, 1956",
     "Ronkin_Early Buddhist Metaphysics"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika Abh02t"
+    },
+    "titles": {
+      "original": "Vibhaṅga-mūlaṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Vibhaṅga-mūlaṭīkā (tika-abh02)"
+    },
+    "edition": {
+      "collection": "Tika-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

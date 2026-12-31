@@ -12,5 +12,32 @@
     "Buddhist Legends. Dhammapada Commentary.Vol1_Eugene W. Burlingame, 1921",
     "Concept of Poverty in the Pall Canon_Mavis Lillian Fenn, 1994",
     "Four Illusions. Candrakirti's Advice for Travelers on the Bodhisattva Path_Karen C. Lang, 2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 70"
+    },
+    "titles": {
+      "original": "Kuddālajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

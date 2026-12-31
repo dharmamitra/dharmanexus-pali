@@ -16,5 +16,32 @@
     "Literature of the Personalists of Early Buddhism (Pudgalavadin)_Thich Thien Chau_1996",
     "Modern school of Vipassana – a Buddhist tradition_Nora Melnikova, 2014",
     "Theravada Buddhist Meditation Vipassana_Pa-Auk Sayadaw"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 4.1",
+      "pts": "Ud 34"
+    },
+    "titles": {
+      "original": "Meghiya Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

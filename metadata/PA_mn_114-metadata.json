@@ -18,5 +18,33 @@
     "Aspects of early Buddhist Sociological thought_Pategama Gnanarama, 1998",
     "BRITISH BUDDHISM. Teachings, practice and development_Robert Bluck, 2006",
     "Philosophy of Desire in the Buddhist Pali Canon_David Webster, 2005"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 114",
+      "pts": "MN iii 45"
+    },
+    "titles": {
+      "original": "Sevitabbāsevitabba Sutta",
+      "english": "What Should and Should Not Be Cultivated"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

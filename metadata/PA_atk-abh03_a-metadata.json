@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Collins_Nirvana and other Buddhist felicities ",
     "Reference Table of Pali Literature_Bhikkhu Nyanatusita, 2008"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk Abh03a"
+    },
+    "titles": {
+      "original": "Pañcapakaraṇa-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Pañcapakaraṇa-aṭṭhakathā (atk-abh03)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

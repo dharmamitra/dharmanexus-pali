@@ -13,5 +13,32 @@
     "Buddha in Theravada Buddhism. A Study of the Concept of Buddha in the Pali Commentaries_Toshiichi Endo, 1997",
     "Research on the Dirgha-agama_Dhammadinna, ed., 2014",
     "Buddhist Rituals Death And Rebirth. Contemporary Sri Lankan Practice_Rita Langer, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0504a"
+    },
+    "titles": {
+      "original": "Itivuttaka-aṭṭhakathā",
+      "english": "The Commentary on the Itivuttaka"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

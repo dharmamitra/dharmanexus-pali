@@ -13,5 +13,32 @@
     "Mcdermott_Group karma",
     "Constituting Communities. Theravada..Religious Cultures of S & SE Asia_ John Clifford Holt, Jacob N. Kinnard, Jonathan S. Walters, 2003_a",
     "ENVIRONMENTAL ETHICS IN BUDDHISM. A virtues approach_Pragati Sahni, 2008"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 194"
+    },
+    "titles": {
+      "original": "Maṇicorajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

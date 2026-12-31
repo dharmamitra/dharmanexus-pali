@@ -7,5 +7,32 @@
   "filename": "PA_vv_30",
   "raw_metadata": "# Ucchudāyikāvimānavatthu (Vv 30)\n\n**ID:** Vv 30  \n**Section:** Vimānavatthu (vv)  \n**Collection:** Sutta  \n**Title (Pali):** Ucchudāyikāvimānavatthu  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0506m.mul0.xml](https://tipitaka.org/romn/cscd/s0506m.mul0.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Full parallels: Vv 48 Ucchuvimānavatthu\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vv 30"
+    },
+    "titles": {
+      "original": "Ucchudāyikāvimānavatthu"
+    },
+    "location": {
+      "section": "Vimānavatthu (vv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0506m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -10,5 +10,33 @@
   "reflit_sources": [
     "Foundation for Yoga Practitioners. Yogacarabhumi and Its Adaptation in India, East Asia, and Tibet_Ulrich Timme Kragh, ed., 2013",
     "Philosophy and its Development in Nikayas and Abhidhamma_UMIMARO WATANABE, 1983"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kv 1.6"
+    },
+    "titles": {
+      "original": "Sabbamatthītikathā"
+    },
+    "location": {
+      "section": "Kathāvatthu (kv)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m3.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

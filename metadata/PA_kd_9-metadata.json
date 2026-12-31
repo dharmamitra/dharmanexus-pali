@@ -16,5 +16,31 @@
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979",
     "Survey of Vinaya Litterature_Prebish, 1994",
     "Tradition and development in the mo-ho-seng-chi'i-lu (Mahasanghika)_Kang-yuan Sung,  1999"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 9"
+    },
+    "titles": {
+      "original": "Campeyyakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul8.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

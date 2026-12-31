@@ -9,5 +9,32 @@
   "reflit_confidence": "medium",
   "reflit_sources": [
     "How Ajatasatru Was Reformed. Domestication of ’Ajase’ and Stories in Buddhist History_Michael RADICH, 2011"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk Vin02a1"
+    },
+    "titles": {
+      "original": "Pācittiya-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Vinayapiṭake (Dutiyo bhāgo) (atk-vin02)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Vinaya",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

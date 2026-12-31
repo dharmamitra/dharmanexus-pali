@@ -15,5 +15,33 @@
     "Radich_The Somatics of Liberation_Ideas about Embodiment in Buddhism from Its Origins to the Fifth Century C.E",
     "Reexamining Jhana. Towards a Critical Reconstruction of Early Buddhist Soteriology _Grzegorz Polak, 2011",
     "Research on the Madhyama-agama_Dhammadinna, ed"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 102",
+      "pts": "MN ii 228"
+    },
+    "titles": {
+      "original": "Pañcattaya Sutta",
+      "english": "The Five and Three"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

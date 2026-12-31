@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Study of the Connotation, Significance and Development of Resolve in Early Buddhism_Lim Hwee San (Shih You Xin), 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 78 (It 3.29 PTS It 69)"
+    },
+    "titles": {
+      "original": "Dhātusosaṁsandana Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

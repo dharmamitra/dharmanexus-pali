@@ -11,5 +11,33 @@
     "Studies in Abhidharma Literature and the Origins of Buddhist Philosophical System_Erich Frauwallner,  1995",
     "Buddhist Path to Awakening A Study of the Bodhi-Pakkhiya Dhamma_R M Gethin 2001(1992)",
     "Buddhist Insight. Essay_Alex Wayman, 1984"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ps 1.2"
+    },
+    "titles": {
+      "original": "Diṭṭhikathā"
+    },
+    "location": {
+      "section": "Paṭisambhidāmagga (ps)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0517m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "genre:sutra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

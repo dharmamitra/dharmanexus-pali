@@ -9,5 +9,33 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Imagining a Place for Buddhism. Literary Culture and Religious Community in Tamil-Speaking South India_ANNE E. MONIUS, 2001"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vv 37"
+    },
+    "titles": {
+      "original": "Visālakkhivimānavatthu"
+    },
+    "location": {
+      "section": "Vimānavatthu (vv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0506m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

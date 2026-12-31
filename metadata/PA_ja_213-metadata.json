@@ -12,5 +12,32 @@
     "Buddhist Backgrounds of the Burmese Revolution_E. Sarkisyanz , 1965",
     "Jataka Together with Its Commentary 2_ V. Fausböll, 1879",
     "Jataka Together with Its Commentary 5_ V. Fausböll, 1891"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 213"
+    },
+    "titles": {
+      "original": "Bharujātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

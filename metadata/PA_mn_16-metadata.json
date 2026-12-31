@@ -16,5 +16,32 @@
     "Early Buddhist monachism_Sukumar Dutt, 1924",
     "Buddhist Concept of Perception (Sanna)(samjna) with Special Reference to Theravada. Critical Study_Khin May Thi, 1998",
     "Buddhist Students manual_Christmas Humphreys, ed., 1956"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 16",
+      "pts": "MN i 101"
+    },
+    "titles": {
+      "original": "Cetokhila Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

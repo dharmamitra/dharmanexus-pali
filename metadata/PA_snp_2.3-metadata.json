@@ -11,5 +11,33 @@
     "Buddhism and Jainism_K. T. S. Sarao, Jeffery D. Long, eds., 2017",
     "Buddhist Women Across Cultures_Karma Lekshe Tsomo, 1999",
     "Dhammapada_F. MAX MÜLLER, 1881"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.3",
+      "pts": "Snp 45"
+    },
+    "titles": {
+      "original": "Hiri Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

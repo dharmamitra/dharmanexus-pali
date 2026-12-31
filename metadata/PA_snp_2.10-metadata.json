@@ -13,5 +13,34 @@
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Prakrit Dhammapada_BENIMADHAB BARUA, 1921",
     "Theravada Buddhism and the British Encounter. ... nineteenth-century Sri Lanka_Elizabeth J. Harris, 2006"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.10",
+      "pts": "Snp 57"
+    },
+    "titles": {
+      "original": "Uṭṭhāna Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,33 @@
     "HISTORY OF EARLY CHINESE BUDDHISM. 1_Zenryu Tsukamoto, 1979_OCR ",
     "Middle Length Discourses of the Buddha. Translation of the Majjhima Nikaya_Bhikkhu Nanamoli and Bhikkhu Bodhi, 1995 ",
     "Shulman_Sati-paṭṭhāna-sutta on mindfulness memory and liberation "
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 113",
+      "pts": "MN iii 37"
+    },
+    "titles": {
+      "original": "Sappurisa Sutta",
+      "english": "A True Person"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,32 @@
     "Pain and its Ending. Four Noble Truths in Theravada Buddhist Canon_Carol S. Anderson, 1999",
     "Philosophy and its Development in Nikayas and Abhidhamma_UMIMARO WATANABE, 1983",
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 32",
+      "pts": "MN i 212"
+    },
+    "titles": {
+      "original": "Mahāgosiṅga Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -13,5 +13,32 @@
     "Handbook of Pali Literature_Oskar von Hinüber, 1996",
     "Pali literature. Including the canonical literature in Prakrit and Sanskrit of all the Hinayana schools of Buddhism_K. R Norman, 1983",
     "Pali Language and Literature_Kanai Lal Hazra, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 29"
+    },
+    "titles": {
+      "original": "Nāga Saṁyutta",
+      "english": "Connected Discourses on Nāgas"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0303m.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

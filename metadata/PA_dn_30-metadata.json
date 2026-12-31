@@ -13,5 +13,32 @@
     "Buddhist Studies in Honour of Hammalava Saddhatissa_Gatare Dhammapala, Richard Gombrich, K. R. Norman, eds., 1984_a",
     "Foundation History of the Nuns’ Order_Bhikkhu Analayo, 2016",
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 30",
+      "pts": "DN iii 142"
+    },
+    "titles": {
+      "original": "Lakkhaṇa Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

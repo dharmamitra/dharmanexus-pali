@@ -9,5 +9,34 @@
   "reflit_confidence": "medium",
   "reflit_sources": [
     "Catalog"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thi-Ap 24"
+    },
+    "titles": {
+      "original": "Sakulātherīapadāna"
+    },
+    "location": {
+      "section": "Therīapadāna (thi-ap)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0510m2.mul16.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

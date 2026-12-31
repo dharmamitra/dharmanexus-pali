@@ -16,5 +16,33 @@
     "Middle Length Discourses of the Buddha. Translation of the Majjhima Nikaya_Bhikkhu Nanamoli and Bhikkhu Bodhi, 1995",
     "Pali literature. Including the canonical literature in Prakrit and Sanskrit of all the Hinayana schools of Buddhism_K. R Norman, 1983",
     "Sanskrithandschriften aus den Turfanfunden.Teil.3_Waldschmidt, 1971"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 94",
+      "pts": "MN ii 157"
+    },
+    "titles": {
+      "original": "Ghoṭamukha Sutta",
+      "english": "With Ghoṭamukha"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -13,5 +13,33 @@
     "Heart of the Shin Buddhist Path A Life of Awakening_Takamaro Shigaraki, David Matsumoto, 2013",
     "Less Traveled Path. Meditation and Textual Practice in Saddharmasmrtyupasthana (yogacara)_Daniel Malinowski Stuart, 2012",
     "Sutta-Nipata  New Translation from the Pali Canon_H  Saddhatissa,  2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.14",
+      "pts": "Snp 66"
+    },
+    "titles": {
+      "original": "Dhammika Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

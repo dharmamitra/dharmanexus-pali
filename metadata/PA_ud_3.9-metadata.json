@@ -9,5 +9,32 @@
   "reflit_confidence": "medium",
   "reflit_sources": [
     "Vinaya Pitaka vol 2 - Suttavibhanga_I.B Horner"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 3.9",
+      "pts": "Ud 31"
+    },
+    "titles": {
+      "original": "Sippa Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,31 @@
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979",
     "Tradition and Development in the Mo-ho-seng-ch’i-lu (Mahasamghika)_Kang-yuan Sung, 1999",
     "Tsedroen_Brief history of the Vinaya"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 15"
+    },
+    "titles": {
+      "original": "Khuddakavatthukkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m3.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

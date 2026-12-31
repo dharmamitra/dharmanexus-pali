@@ -14,5 +14,32 @@
     "On Presenting Characters and Representation of Persons…Characters in Narrative Suttas of the Majjhima Nikaya_ Bruno Galasek, 2016",
     "Rethinking the Buddha. Early Buddhist Philosophy as Meditative Perception_Eviatar Shulman, 2014",
     "Untersuchungen zur Buddhistischen Literatur. Gustav Roth, gewidmet_Bechert, Bretfeld, Kieffer-Pülz, eds., 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 55",
+      "pts": "MN i 368"
+    },
+    "titles": {
+      "original": "Jīvaka Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

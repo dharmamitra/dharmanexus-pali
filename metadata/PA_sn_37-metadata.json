@@ -14,5 +14,31 @@
     "Sexuality in Classical South Asian Buddhism_Jose Ignacio Cabezon, 2017",
     "Characterization of Ananda in Pali Canon of Theravada. Hagiographic Study_Michael Freedman, 1977",
     "Pali Language and Literature_Kanai Lal Hazra, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 37"
+    },
+    "titles": {
+      "original": "Mātugāma Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0304m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

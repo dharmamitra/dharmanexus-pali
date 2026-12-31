@@ -13,5 +13,32 @@
     "History of Buddhist Thought_Edward J. Thomas, 1933",
     "Jataka Together with Its Commentary 4_ V. Fausböll, 1887",
     "Religions and Trade. Religious Formation, Transformation and Cross-Cultural Exchange.. East and West_Peter Wick, Volker Rabens, ed, 2013_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 454"
+    },
+    "titles": {
+      "original": "Ghaṭapaṇḍitajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,32 @@
     "Collins_Nirvana and other Buddhist felicities",
     "Jataka Together with Its Commentary 3_ V. Fausböll, 1883",
     "Traditional Theravada Meditation and its Modem-Era Suppression_Kate Crosby, 2013_x"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 400"
+    },
+    "titles": {
+      "original": "Dabbhapupphajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

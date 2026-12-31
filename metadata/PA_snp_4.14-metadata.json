@@ -15,5 +15,33 @@
     "Buddhist Thought and Ritual_David J. Kalupahana, 2001_(A)",
     "Pali Literature…Canonical Literature in Prakrit and Sanskrit of all Hinayana Schools of Buddhism_K. R. Norman, 1983",
     "Tournier_Eltschinger_Sernesi_Archaeologies of the Written_Indian, Tibetan, and Buddhist Studies in Honour of Cristina Scherrer-Schaub"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.14",
+      "pts": "Snp 179"
+    },
+    "titles": {
+      "original": "Tuvaṭaka Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

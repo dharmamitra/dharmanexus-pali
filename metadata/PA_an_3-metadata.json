@@ -14,5 +14,29 @@
     "Rethinking the Buddha. Early Buddhist Philosophy as Meditative Perception_Eviatar Shulman, 2014",
     "Somatics of Liberation. Ideas about Embodiment in Buddhism from its Origin to 5.c_Michael David Radich, 2007_OCR",
     "Women in Early Indian Buddhism. Comparative Textual Studies_Alice Collett, ed., 2014_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 3"
+    },
+    "titles": {
+      "original": "Tikanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

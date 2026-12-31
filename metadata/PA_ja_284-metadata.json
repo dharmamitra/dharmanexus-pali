@@ -12,5 +12,32 @@
     "Concept of Poverty in the Pall Canon_Mavis Lillian Fenn, 1994",
     "Cambodian Buddhism. History and Practice_Ian Harris, 2005",
     "Shaw_Buddhist Goddesses of India"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 284"
+    },
+    "titles": {
+      "original": "Sirijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

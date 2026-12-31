@@ -11,5 +11,32 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Guide Through the Abhidhamma Pitaka & Paticca-Samuppada, Doctr. of Dep. orig_NYANATILOKA MAHÁTHERA, 1938, 1957, 2007",
     "Buddhist Path to Awakening A Study of the Bodhi-Pakkhiya Dhamma_R M Gethin 2001(1992)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vb 9"
+    },
+    "titles": {
+      "original": "Iddhipādavibhaṅga"
+    },
+    "location": {
+      "section": "Vibhaṅga (vb)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh02m.mul8.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

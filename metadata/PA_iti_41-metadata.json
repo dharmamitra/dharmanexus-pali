@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Paramis paramitas in Theravada and Mahayana_WAR YAR MEIN DA, 2015"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 41 (It 2.14 PTS It 35)"
+    },
+    "titles": {
+      "original": "Paññāparihīna Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

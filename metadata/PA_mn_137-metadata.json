@@ -17,5 +17,33 @@
     "Handbook of Ethical Foundations of Mindfulness_Steven Stanley, Ronald E. Purser, Nirbhay N. Singh, 2018_a",
     "Less Traveled Path. Meditation and Textual Practice in Saddharmasmrtyupasthana (yogacara)_Daniel Malinowski Stuart, 2012",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 137",
+      "pts": "MN iii 215"
+    },
+    "titles": {
+      "original": "Saḷāyatanavibhaṅga Sutta",
+      "english": "The Analysis of the Six Sense Fields"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,32 @@
     "Reexamining Jhana. Towards a Critical Reconstruction of Early Buddhist Soteriology _Grzegorz Polak, 2011",
     "Study of Cetana and the Dynamics of Volition in Theravada Buddhism_Nalini Devdas_thesis, 2004",
     "Two Traditions of Meditation in Ancient India_Johannes Bronkhorst, 1993"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 14",
+      "pts": "MN i 91"
+    },
+    "titles": {
+      "original": "Cūḷadukkhakkhandha Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

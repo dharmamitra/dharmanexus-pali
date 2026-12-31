@@ -19,5 +19,32 @@
     "Pye_Skillful Means_A Mahayana Buddhist Concept",
     "Pressing Out Pure Honey. A Practitioner’s Study Guide (Majjhima Nikaya )_Sharda Rogell, 2003",
     "Buddhist Deliverance. A Re-evaluation of the Relationship Between Samatha and Vipassana_Phramonchai Saitanaporn, 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 30",
+      "pts": "MN i 198"
+    },
+    "titles": {
+      "original": "Cūḷasāropama Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

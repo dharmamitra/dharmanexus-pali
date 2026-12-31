@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "On Bodhisattva Path in Gandhara...Fragment 4 and 11 from Bajaur Collection of Kharosthi Manuscripts_Andrea Schlosser, 2016"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cnd 23"
+    },
+    "titles": {
+      "original": "Khaggavisāṇasuttaniddesa"
+    },
+    "location": {
+      "section": "Cūḷaniddesa (cnd)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0516m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

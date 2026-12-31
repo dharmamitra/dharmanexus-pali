@@ -12,5 +12,32 @@
     "Buddhist Wisdom Verses. 551 verses from the Canon_Anandajoti, 2010",
     "Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya_Bhikkhu Bodhi 2003_x",
     "Book of Kindred Sayings. Samyukta Nikaya I_Mrs. Rhys Davids, 1917"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 92"
+    },
+    "titles": {
+      "original": "Mahāsārajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

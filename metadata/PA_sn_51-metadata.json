@@ -13,5 +13,31 @@
     "Sayings of the Buddha-New Translations from the Pali Nikayas_Rupert Gethin, 2008",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Guide Through the Abhidhamma Pitaka & Paticca-Samuppada, Doctr. of Dep. orig_NYANATILOKA MAHÁTHERA, 1938, 1957, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 51"
+    },
+    "titles": {
+      "original": "Iddhipāda Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0305m.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Pranke dissertation",
     "Spreading the Dhamma. Writing, Orality, and Textual Transmission in Buddhist Northern Thailand_Daniel M. Veidlinger, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk Vin01a"
+    },
+    "titles": {
+      "original": "Pārājikakaṇḍa-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Vinayapiṭake (Paṭhamo bhāgo) (atk-vin01)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Vinaya",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,32 @@
     "Mahaprajnaparamitasastra-Vol-2_ÉTIENNE LAMOTTE, tr",
     "ENVIRONMENTAL ETHICS IN BUDDHISM. A virtues approach_Pragati Sahni, 2008",
     "Buddhist Backgrounds of the Burmese Revolution_E. Sarkisyanz , 1965"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 55"
+    },
+    "titles": {
+      "original": "Pañcāvudhajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

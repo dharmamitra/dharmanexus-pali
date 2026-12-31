@@ -7,5 +7,32 @@
   "filename": "PA_patthana_9.16",
   "raw_metadata": "# Saraṇaduka, Vedanāttikādi (Patthana 9.16)\n\n**ID:** Patthana 9.16  \n**Section:** Patthana (patthana)  \n**Collection:** Abhidhamma  \n**Title (Pali):** Saraṇaduka, Vedanāttikādi  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/abh03m11.mul4.xml](https://tipitaka.org/romn/cscd/abh03m11.mul4.xml)\n\n## AI-generated Overview (from reference literature)\n\n*This overview was drafted by an AI model from the cited scholarship and catalog data and may contain errors; verify against the sources before relying on it.*\n\n*Saraṇaduka, Vedanāttikādi* is a canonical Abhidhamma treatise situated within the *Paṭṭhāna* collection. Structurally, it forms part of the combinatorial analysis of conditional relations (*paccaya*) that pairs dyads (*duka*) and triads (*tika*), specifically treating the conditionality between dhammas of the *saraṇa* dyad (states accompanied by corruption or mental defilements) and the *vedanā* triad (feelings) alongside subsequent triads.\n\nNo secondary literature passages specifically discussing this section were located in the dossier.\n\n*No discussion of this text was found in the reference-literature corpus; the overview relies on catalog data.*\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Patthana 9.16"
+    },
+    "titles": {
+      "original": "Saraṇaduka, Vedanāttikādi"
+    },
+    "location": {
+      "section": "Patthana (patthana)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m11.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

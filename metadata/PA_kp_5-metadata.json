@@ -17,5 +17,32 @@
     "Survey of Paramattha Dhammas_Sujin Boriharnwanaket",
     "Theories of the Gift in South Asia. Hindu, Buddhist, and Jain Reflections on Dana_ Maria Heim, 2004",
     "Walker_Unfolding Buddhism_Communal Scripts, Localized Translations, and the Work of the Dying in Cambodian Chanted Leporellos"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kp 5",
+      "pts": "Kp 2"
+    },
+    "titles": {
+      "original": "Maṅgala Sutta"
+    },
+    "location": {
+      "section": "Khuddakapāṭha (kp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0501m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

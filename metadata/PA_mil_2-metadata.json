@@ -12,5 +12,30 @@
     "Encyclopedia of Indian Philosophies, Vol. 1 - Potter",
     "Pali. A Grammar of the Language of the Theravada Tipitaka_Thomas Oberlies, 2001",
     "Vinaya Pitaka vol 6 - Parivara_I.B Horner"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Mil 2"
+    },
+    "titles": {
+      "original": "Bāhirakathā"
+    },
+    "location": {
+      "section": "Milindapañha (mil)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0518m.nrf0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

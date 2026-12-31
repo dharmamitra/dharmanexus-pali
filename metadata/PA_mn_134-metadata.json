@@ -16,5 +16,33 @@
     "Holz_The Bhadrakarātrī-sūtra_Apotropaic Scriptures in Early Indian Buddhism",
     "Middle Length Discourses of the Buddha. Translation of the Majjhima Nikaya_Bhikkhu Nanamoli and Bhikkhu Bodhi, 1995",
     "Skilling_Dharma, Dhāraṇī, Abhidharma, Avadāna_What was taught in Trayastriṃśa"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 134",
+      "pts": "MN iii 199"
+    },
+    "titles": {
+      "original": "Lomasakaṅgiyabhaddekaratta Sutta",
+      "english": "Lomasakaṅgiya and One Fine Night"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,32 @@
     "Introduction to the Study of Theravada Buddhism in Burma_Niharranjan Ray, 1946",
     "Origins and early History of Maharatnakuta Tradition of Mahayana. Study of Ratnarasi-Sutra. Vol 1_Jonathan A. Silk, 1994",
     "Buddha and the Shape of Belief. Indic Visual Jatakamalas, vol.1_Leela Aditi Wood, 2005"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 539"
+    },
+    "titles": {
+      "original": "Mahājanakajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

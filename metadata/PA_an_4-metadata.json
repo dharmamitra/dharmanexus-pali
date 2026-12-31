@@ -17,5 +17,29 @@
     "Mind Illuminated. A Complete Meditation Guide Integrating Buddhist Wisdom and Brain Science_ Culadasa (John Yates), M. Immergut, 2011",
     "Reexamining Jhana. Towards a Critical Reconstruction of Early Buddhist Soteriology _Grzegorz Polak, 2011",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 4"
+    },
+    "titles": {
+      "original": "Catukkanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

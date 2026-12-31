@@ -15,5 +15,32 @@
     "Hindu and Buddhist Ideas in Dialogue. Self and No-Self_Kuznetsova, Irina, Ganeri, Jonardon, Ram-Prasad, Chakravarthi, 2012_(a)",
     "Somatics of Liberation. Ideas about Embodiment in Buddhism from its Origin to 5.c_Michael David Radich, 2007_OCR",
     "Wynne_The origin of Buddhist meditation"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 26",
+      "pts": "MN i 160"
+    },
+    "titles": {
+      "original": "Pāsarāsi Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,31 @@
     "In Defence of Dharma. Just-war ideology in Buddhist Sri Lanka_Tessa J. Bartholomeusz, 2002",
     "Violence and the world's religious traditions. Introduction_Michael K. Jerryson, Mark Juergensmeyer, Margo Kitts, 2017",
     "Numerical Discourses of the Buddha. A Complete Translation of the Anguttara Nikaya_Bhikkhu Bodhi, tr, 2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 42"
+    },
+    "titles": {
+      "original": "Gāmaṇi Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0304m.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

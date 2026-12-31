@@ -17,5 +17,33 @@
     "Middle Length Discourses of the Buddha. Translation of the Majjhima Nikaya_Bhikkhu Nanamoli and Bhikkhu Bodhi, 1995",
     "Nattier_The 12 Divisions of Scriptures in the Earliest Chinese",
     "Pain and Its Ending. The Four Noble Truths in the Theravada Buddhist Canon_Anderson, Carol, 2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 91",
+      "pts": "MN ii 133"
+    },
+    "titles": {
+      "original": "Brahmāyu Sutta",
+      "english": "With Brahmāyu"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

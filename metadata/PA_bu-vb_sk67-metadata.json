@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya_Bhikkhu Bodhi 2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Sk67"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Sekhiya 67",
+      "english": "Covering the head"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -15,5 +15,33 @@
     "Rethinking the Buddha. Early Buddhist Philosophy as Meditative Perception_Eviatar Shulman, 2014",
     "Ties That Bind. Maternal Imagery and Discourse in Indian Buddhism_Reiko Ohnuma, 2012",
     "Tournier_Eltschinger_Sernesi_Archaeologies of the Written_Indian, Tibetan, and Buddhist Studies in Honour of Cristina Scherrer-Schaub"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.11",
+      "pts": "Snp 168"
+    },
+    "titles": {
+      "original": "Kalahavivāda Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

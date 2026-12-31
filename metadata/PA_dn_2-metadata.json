@@ -17,5 +17,32 @@
     "Perspectives on Satipatthana_Analayo, 2014",
     "Rethinking the Buddha. Early Buddhist Philosophy as Meditative Perception_Eviatar Shulman, 2014",
     "Study of the Sramanyaphala-Sutra_Graeme MacQueen, 1988"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 2",
+      "pts": "DN i 47"
+    },
+    "titles": {
+      "original": "Sāmaññaphala Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0101m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

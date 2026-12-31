@@ -14,5 +14,33 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933",
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 1.3",
+      "pts": "Snp 6"
+    },
+    "titles": {
+      "original": "Khaggavisāṇa Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

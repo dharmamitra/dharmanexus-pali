@@ -15,5 +15,32 @@
     "Kuan_Mindfulness in Early Buddhism",
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_",
     "Research on the Dirgha-agama_Dhammadinna, ed., 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 34",
+      "pts": "DN iii 272"
+    },
+    "titles": {
+      "original": "Dasuttara Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul10.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

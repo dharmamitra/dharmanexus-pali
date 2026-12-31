@@ -9,5 +9,33 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Zen and the Taming of the Bull_Walpola Rahula, 1978"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thag 16.10"
+    },
+    "titles": {
+      "original": "Pārāpariyattheragāthā"
+    },
+    "location": {
+      "section": "Theragāthā (thag)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0508m.mul15.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

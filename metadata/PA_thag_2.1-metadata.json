@@ -11,5 +11,33 @@
     "Bendall_Catalogue of Sanskrit, Pali, and Prakrit books in the British museum acquired during the years 1876-92",
     "Doctrine of Prajna Paramita as Exposed in the Abhisamayalamkara of Maitreya_E. Obermiller, 1984",
     "NEPALESE MANUSCRIPTS. 1. NEVARI AND SANSKRIT_SIEGFRIED LIENHARD and THAKUR LALMANANDHAR"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thag 2.1"
+    },
+    "titles": {
+      "original": "Uttarattheragāthā"
+    },
+    "location": {
+      "section": "Theragāthā (thag)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0508m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

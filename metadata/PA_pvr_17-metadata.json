@@ -14,5 +14,31 @@
     "Upalipariprcchasutra. Ein Text zur buddhistischen Ordensdisziplin_Valentina Stache-Rosen, 1984_x",
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979",
     "Entrance to the Vinaya. Vinayamukha Vol.3_1983"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pvr 17"
+    },
+    "titles": {
+      "original": "Upālipañcaka"
+    },
+    "location": {
+      "section": "Parivāra (pvr)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m4.mul13.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

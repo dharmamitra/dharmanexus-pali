@@ -17,5 +17,32 @@
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_",
     "Survey of the Essence of Dhammasangani in Abhidhamma_Tan Poh Beng, 2015",
     "Walker_Unfolding Buddhism_Communal Scripts, Localized Translations, and the Work of the Dying in Cambodian Chanted Leporellos"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ds 1.1"
+    },
+    "titles": {
+      "original": "Tikamātikā"
+    },
+    "location": {
+      "section": "Dhammasaṅgaṇī (ds)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh01m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

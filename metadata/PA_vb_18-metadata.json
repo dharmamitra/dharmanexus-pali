@@ -14,5 +14,32 @@
     "Indian Buddhism. A Survey With Bibliographical Notes_Hajime Nakamura, 1980",
     "Elucidating the Path to Liberation. Study of the commentary on the \"Abhidharmakosa\" by the first Dalai Lama_David Patt, 1993",
     "Pali Language and Literature_Kanai Lal Hazra, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vb 18"
+    },
+    "titles": {
+      "original": "Dhammahadayavibhaṅga"
+    },
+    "location": {
+      "section": "Vibhaṅga (vb)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh02m.mul17.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "PA_mil_3.3.2 dossier"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Mil 3.3.2"
+    },
+    "titles": {
+      "original": "Purimakoṭipañha"
+    },
+    "location": {
+      "section": "Milindapañha (mil)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0518m.nrf1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:debate",
+      "genre:narrative",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

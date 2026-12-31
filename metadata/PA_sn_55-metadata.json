@@ -14,5 +14,31 @@
     "Mindfully Facing Disease and Death_Analayo, 2016",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 55"
+    },
+    "titles": {
+      "original": "Sotāpatti Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0305m.mul10.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

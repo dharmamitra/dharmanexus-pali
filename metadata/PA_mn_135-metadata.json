@@ -17,5 +17,33 @@
     "On Presenting Characters and Representation of Persons…Characters in Narrative Suttas of the Majjhima Nikaya_ Bruno Galasek, 2016",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen",
     "Translating Buddhist Chinese. Problems and prospects_Konrad Meisig, 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 135",
+      "pts": "MN iii 202"
+    },
+    "titles": {
+      "original": "Cūḷakammavibhaṅga Sutta",
+      "english": "The Shorter Analysis of Deeds"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

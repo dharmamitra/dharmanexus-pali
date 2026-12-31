@@ -14,5 +14,32 @@
     "Thailand’s theory of monarchy. Vessantara Jataka and the idea of the perfect man_Patrick Jory, 2016",
     "Enthroned Buddha in Majesty. An Iconological Study_Nicolas Revire, 2016",
     "Long Discourses of the Buddha. Digha nikaya_Maurice Walshe, 1987"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 95"
+    },
+    "titles": {
+      "original": "Mahāsudassanajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

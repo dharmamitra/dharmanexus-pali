@@ -12,5 +12,34 @@
     "Culavamsa 1_Wilhelm Geiger, tr., 1953",
     "No turning back. Concept of irreversibility in Indian Mahayana literature_Peter James Gilks, 2010",
     "Study of the Connotation, Significance and Development of Resolve in Early Buddhism_Lim Hwee San (Shih You Xin), 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bv 2"
+    },
+    "titles": {
+      "original": "Sumedhapatthanākathā"
+    },
+    "location": {
+      "section": "Buddhavaṁsa (bv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0511m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -19,5 +19,33 @@
     "Jatakamala or Garland of Birth-Stories by  Aryasura_J. S. Speyer, tr, 1895, 2010",
     "Buddhist Thought and Ritual_David J. Kalupahana, 2001_(A)",
     "Silk_Incestuous ancestries_On the Family Origins of Gautama Siddhārtha, Interpretations of Genesis 20.12, and the Status of Scripture in Buddhism"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.13",
+      "pts": "Snp 63"
+    },
+    "titles": {
+      "original": "Sammāparibbājanīya Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

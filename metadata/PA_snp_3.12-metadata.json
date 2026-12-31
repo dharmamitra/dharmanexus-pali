@@ -14,5 +14,32 @@
     "From Grasping to Emptiness – Excursions into the Thought-world of the Pali Discourses (2)_Analayo, 2010",
     "Gómez_Proto-Mādhyamika in the Pāli Canon",
     "History of Indian Literature, Vol. VII Buddhist and Jaina, Fasc. 2 Pali Literature incl.. Prakrit.._Kenneth Roy Norman Jan Gonda, Ed"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 3.12",
+      "pts": "Snp 139"
+    },
+    "titles": {
+      "original": "Dvayatānupassanā Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

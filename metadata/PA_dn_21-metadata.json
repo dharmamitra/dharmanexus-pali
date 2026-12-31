@@ -18,5 +18,32 @@
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Studies in Agama Literature. With Special Reference to the Shorter Chinese Samyuktagama_Marcus Bingenheimer",
     "Tournier_Eltschinger_Sernesi_Archaeologies of the Written_Indian, Tibetan, and Buddhist Studies in Honour of Cristina Scherrer-Schaub"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 21",
+      "pts": "DN ii 263"
+    },
+    "titles": {
+      "original": "Sakkapañha Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

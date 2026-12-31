@@ -12,5 +12,33 @@
     "Courtesans and Tantric Consorts. Sexualities in Buddhist Narrative, Iconography, and Ritual_Serinity Young, 2004",
     "Encyclopedia of Psychology and Religion. 2. ed_David A. Leeming, ed., 2014",
     "Women in the Footsteps of the Buddha. Struggle for Liberation in the Therigatha_KATHRYN R. BLACKSTONE, 2000"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thig 1.11"
+    },
+    "titles": {
+      "original": "Muttātherīgāthā"
+    },
+    "location": {
+      "section": "Therīgāthā (thig)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0509m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:song",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

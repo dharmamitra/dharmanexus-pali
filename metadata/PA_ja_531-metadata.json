@@ -18,5 +18,32 @@
     "Silk_Indian Buddhist Attitudes toward Outcastes_Rhetoric around caṇḍālas",
     "Systematic Survey of Buddhist Sanskrit Literature_Akira Yuyama, 1979",
     "Theravada Buddhism. Continuity, Diversity, and Identity_Kate Crosby, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 531"
+    },
+    "titles": {
+      "original": "Kusajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -9,5 +9,31 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Entrance to the Vinaya. Vinayamukha Vol.3_1983"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pvr 15"
+    },
+    "titles": {
+      "original": "Mahāsaṅgāma"
+    },
+    "location": {
+      "section": "Parivāra (pvr)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m4.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

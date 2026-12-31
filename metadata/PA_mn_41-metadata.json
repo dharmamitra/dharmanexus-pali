@@ -18,5 +18,32 @@
     "Nattier_The Names of Amitābha:Amitāyus in Early Chinese Buddhist Translations_1",
     "This Being, That Becomes The Buddha’s Teaching on Conditionality_Dhivan, Sagaraghosa, 2011",
     "Truth of Rebirth And Why it Matters for Buddhist Practice_Thanissaro Bhikkhu, 2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 41",
+      "pts": "MN i 285"
+    },
+    "titles": {
+      "original": "Sāleyyaka Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

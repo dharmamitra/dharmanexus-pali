@@ -14,5 +14,32 @@
     "Buddhist Wisdom Verses. 551 verses from the Canon_Anandajoti, 2010",
     "Brough_The Chinese Pseudo-Translation of Ārya-Śura's Jātaka-Mālā",
     "Paramis paramitas in Theravada and Mahayana_WAR YAR MEIN DA, 2015"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 443"
+    },
+    "titles": {
+      "original": "Cūḷabodhijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

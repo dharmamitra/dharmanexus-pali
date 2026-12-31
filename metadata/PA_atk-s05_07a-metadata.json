@@ -17,5 +17,33 @@
     "Feeding the Ancestors. Ancestor Worship in Ancient Hinduism and Buddhism_Matthew Rae Sayers, 2008",
     "Sacred biography in the Buddhist Traditions of South and Southeast Asia_Juliane Schober, ed., 1997",
     "Shirker_Petavatthu dissertation"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0507a"
+    },
+    "titles": {
+      "original": "Petavatthu-aṭṭhakathā",
+      "english": "Elucidation of the Intrinsic Meaning: The Commentary on the Peta-Stories"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:narrative",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

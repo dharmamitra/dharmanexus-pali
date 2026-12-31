@@ -11,5 +11,31 @@
     "Pali Literature…Canonical Literature in Prakrit and Sanskrit of all Hinayana Schools of Buddhism_K. R. Norman, 1983",
     "Earliest Vinaya and the Beginnings of Buddhist Literature_Frauwallner, 1956",
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 12"
+    },
+    "titles": {
+      "original": "Pārivāsikakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m3.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

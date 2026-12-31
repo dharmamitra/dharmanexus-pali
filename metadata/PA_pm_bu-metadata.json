@@ -15,5 +15,29 @@
     "Rhys David and Oldenberg_Vinaya texts",
     "Standing Outside the Gates. A Study of Women's Ordination  in the Pali Vinaya_Kathryn  R. Blackstone, 1995",
     "Wynne_The origin of Buddhist meditation"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pm Bu"
+    },
+    "titles": {
+      "original": "Bhikkhu Pātimokkha"
+    },
+    "location": {
+      "section": "Pātimokkha (pm)"
+    },
+    "edition": {
+      "collection": "Vinaya"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

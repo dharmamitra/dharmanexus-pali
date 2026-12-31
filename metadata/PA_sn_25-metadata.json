@@ -12,5 +12,31 @@
     "Giustarini_Faith and Renunciation in Early Buddhism_Saddhā and Nekkhamma",
     "In the Mirror of Memory. Reflections on Mindfulness and Remembrance in Indian and Tibetan Buddhism_Janet Gyatso, 1992_(A)",
     "Sarvastivada Buddhist Scholasticism_Charles Willemen, Bart Dessein, Collett Cox, 1998"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 25"
+    },
+    "titles": {
+      "original": "Okkanta Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0303m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

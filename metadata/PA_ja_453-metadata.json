@@ -11,5 +11,32 @@
     "Buddhist Thought and Ritual_David J. Kalupahana, 2001_(A)",
     "Buddhistic Studies_Bimala Churn Law,ed., 1931",
     "Prakrit Dhammapada_BENIMADHAB BARUA, 1921"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 453"
+    },
+    "titles": {
+      "original": "Mahāmaṅgalajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

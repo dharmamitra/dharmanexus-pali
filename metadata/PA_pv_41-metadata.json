@@ -11,5 +11,32 @@
     "Abhisamacarika Dharmah. Verhaltensregeln fuer buddhistische Moenche der Mahasamghika-Lokottaravadins. I_Seishi Karashima, 2012",
     "Ancient Indian Tribes_Bimala Churn Law, 1926",
     "Mara. Psychopathology and evil in the Buddhism of India and Tibet_Robert Warren Clark, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pv 41"
+    },
+    "titles": {
+      "original": "Kumārapetavatthu"
+    },
+    "location": {
+      "section": "Petavatthu (pv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0507m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

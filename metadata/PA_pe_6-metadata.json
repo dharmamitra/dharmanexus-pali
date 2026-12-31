@@ -11,5 +11,32 @@
     "Buddhist Asia 2. Second Conference of Buddhist Studies_Giacomella Orofino and Silvio Vita, ed, 2004",
     "Less Traveled Path. Meditation and Textual Practice in Saddharmasmrtyupasthana (yogacara)_Daniel Malinowski Stuart, 2012",
     "Stuart_Yogācāra Substrata? Precedent Frames for Yogācāra Thought Among Third-Century Yoga Practitioners in Greater Gandhāra"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pe 6"
+    },
+    "titles": {
+      "original": "Suttatthasamuccayabhūmi"
+    },
+    "location": {
+      "section": "Peṭakopadesa (pe)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0520m.nrf5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

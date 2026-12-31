@@ -14,5 +14,33 @@
     "Perspectives on Satipatthana_Analayo, 2014",
     "Bodhisattva Ideal. Essays on Emergence of Mahayana_Bhikkhu Nyanatusita himi,ed., 2013",
     "Nagarjuna in Context. Mahayana Buddhism and Early Indian Culture_Joseph Walser  2005"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 109",
+      "pts": "MN iii 15"
+    },
+    "titles": {
+      "original": "Mahāpuṇṇama Sutta",
+      "english": "The Longer Discourse on the Full-Moon Night"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -17,5 +17,32 @@
     "How Ajatasatru Was Reformed. Domestication of ’Ajase’ and Stories in Buddhist History_Michael RADICH, 2011",
     "Mcdermott_Group karma",
     "Problem of the Sentience of Plants in Earliest Buddhism_Lambert Schmithausen, 1991"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 465"
+    },
+    "titles": {
+      "original": "Bhaddasālajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

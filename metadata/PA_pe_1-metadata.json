@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Problem of Two Truths in Buddhism and Vedanta_Mervyn Sprung, ed., 1973"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pe 1"
+    },
+    "titles": {
+      "original": "Ariyasaccappakāsanapaṭhamabhūmi"
+    },
+    "location": {
+      "section": "Peṭakopadesa (pe)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0520m.nrf0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

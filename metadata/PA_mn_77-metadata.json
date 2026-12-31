@@ -18,5 +18,33 @@
     "Translating Buddhist Chinese. Problems and prospects_Konrad Meisig, 2010",
     "Buddhist Meditation  Tranquillity, Imagination and Insight_Kamalashila,  2012",
     "Companion to Buddhist Philosophy_Steven M. Emmanuel, 2013_A"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 77",
+      "pts": "MN ii 1"
+    },
+    "titles": {
+      "original": "Mahāsakuludāyi Sutta",
+      "english": "The Longer Discourse with Sakuludāyī"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

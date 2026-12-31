@@ -11,5 +11,32 @@
     "Buddhist Wisdom Verses. 551 verses from the Canon_Anandajoti, 2010",
     "Early Development of Buddhism in the Red River Delta Basin, Jiaozhi…Sogdian-Jiaozhi Buddhist Monk Kang Senghui_Trung Huynh, 2016",
     "Sri Lankan Impacts on East Asian Buddhism_N Baba, 2012"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 72"
+    },
+    "titles": {
+      "original": "Sīlavahatthijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,31 @@
     "Vedantic Buddhism of the Buddha. A Collection of Historical Texts_James George Jennings, 1948",
     "Buddhistic Studies_Bimala Churn Law,ed., 1931",
     "Book of Kindred Sayings. Samyukta Nikaya IV_Mrs. Rhys Davids, 1927"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 39"
+    },
+    "titles": {
+      "original": "Sāmaṇḍaka Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0304m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

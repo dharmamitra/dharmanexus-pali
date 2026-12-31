@@ -12,5 +12,32 @@
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_",
     "Allon_Introduction_The_Senior_Manuscripts",
     "Gotama Buddha. Vol. I. INCOMPLETE_Nakamura Haijime"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 2.1",
+      "pts": "Ud 10"
+    },
+    "titles": {
+      "original": "Mucalinda Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

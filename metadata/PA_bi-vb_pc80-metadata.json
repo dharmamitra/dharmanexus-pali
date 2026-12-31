@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Untersuchungen zur Buddhistischen Literatur. Gustav Roth, gewidmet_Bechert, Bretfeld, Kieffer-Pülz, eds., 1997",
     "Vorschriften fur die Buddhistische Nonnengemeinde im Vinaya Pitaka der Theravadin_Ute Hüsken, 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bi-Vb Pc80"
+    },
+    "titles": {
+      "original": "Bhikkhunī Vibhaṅga Pācittiya 80",
+      "english": "Ordaining without permission from family"
+    },
+    "location": {
+      "section": "Bhikkhunī Vibhaṅga (bi-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul7.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

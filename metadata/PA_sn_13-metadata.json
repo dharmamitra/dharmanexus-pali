@@ -12,5 +12,31 @@
     "Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya_Bhikkhu Bodhi 2003_x",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Sarvastivada Doctrine of the Path of Spiritual Progress. …Abhidharma-Mahavibhasa-sastra…Abhidharmakosa-bhasya _Liew Jew Chong, 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 13"
+    },
+    "titles": {
+      "original": "Abhisamaya Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0302m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

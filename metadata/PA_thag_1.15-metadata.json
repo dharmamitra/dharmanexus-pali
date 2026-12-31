@@ -9,5 +9,32 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "PA_thag_1.15 dossier"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Thag 1.15"
+    },
+    "titles": {
+      "original": "Kuṇḍadhānattheragāthā"
+    },
+    "location": {
+      "section": "Theragāthā (thag)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0508m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

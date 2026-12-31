@@ -14,5 +14,32 @@
     "Early History of Buddhism in Ceylon_E. W. Adikaram, 1946",
     "Metaphor and Pedagogy in Early Buddhist Literature… Two Sutras from Senior Collection of Gandhai Manuscripts_JA Marino,  2017",
     "Origins and early History of Maharatnakuta Tradition of Mahayana. Study of Ratnarasi-Sutra. Vol 1_Jonathan A. Silk, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 3.10",
+      "pts": "Snp 123"
+    },
+    "titles": {
+      "original": "Kokālika Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

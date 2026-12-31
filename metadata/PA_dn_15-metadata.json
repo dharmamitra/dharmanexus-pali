@@ -16,5 +16,32 @@
     "Perspectives on Satipatthana_Analayo, 2014",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Translating Buddhist Chinese. Problems and prospects_Konrad Meisig, 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 15",
+      "pts": "DN ii 55"
+    },
+    "titles": {
+      "original": "Mahānidāna Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

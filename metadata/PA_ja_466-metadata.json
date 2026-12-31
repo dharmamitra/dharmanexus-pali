@@ -11,5 +11,32 @@
     "Jataka Together with Its Commentary 4_ V. Fausböll, 1887",
     "Hinduism and Buddhism. An Historical Sketch - Volume III_Charles Eliot, 1921",
     "Prakrit Dhammapada_BENIMADHAB BARUA, 1921"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 466"
+    },
+    "titles": {
+      "original": "Samuddavāṇijajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

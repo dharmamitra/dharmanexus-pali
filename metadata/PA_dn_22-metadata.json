@@ -17,5 +17,33 @@
     "Satipatthana. The Direct Path to Realization_Analayo, 2006",
     "Theravada Buddhism. Continuity, Diversity, and Identity_Kate Crosby, 2014",
     "Translating Buddhist Chinese. Problems and prospects_Konrad Meisig, 2010"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 22",
+      "pts": "DN ii 290"
+    },
+    "titles": {
+      "original": "Mahāsatipaṭṭhāna Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul8.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

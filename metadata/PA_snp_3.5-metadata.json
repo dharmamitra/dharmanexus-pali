@@ -12,5 +12,32 @@
     "Suttanipata_PTS_Anderson and Smith,1913",
     "Concept of Poverty in the Pall Canon_Mavis Lillian Fenn, 1994",
     "Maha Parinibbana Sutta_Piya Tan, 2004, 2008"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 3.5",
+      "pts": "Snp 86"
+    },
+    "titles": {
+      "original": "Māgha Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

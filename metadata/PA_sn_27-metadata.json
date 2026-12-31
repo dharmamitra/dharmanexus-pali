@@ -13,5 +13,31 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Text And Context. Hermeneutical Study of Ways The Buddha Answers Questions_Ngoc Cuong Le, 2018",
     "Sarvastivada Buddhist Scholasticism_Charles Willemen, Bart Dessein, Collett Cox, 1998"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 27"
+    },
+    "titles": {
+      "original": "Kilesa Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0303m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

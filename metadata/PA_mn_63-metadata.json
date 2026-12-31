@@ -16,5 +16,32 @@
     "On Presenting Characters and Representation of Persons…Characters in Narrative Suttas of the Majjhima Nikaya_ Bruno Galasek, 2016",
     "Text And Context. Hermeneutical Study of Ways The Buddha Answers Questions_Ngoc Cuong Le, 2018",
     "Theravada Buddhism. Continuity, Diversity, and Identity_Kate Crosby, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 63",
+      "pts": "MN i 426"
+    },
+    "titles": {
+      "original": "Cūḷamālukya Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

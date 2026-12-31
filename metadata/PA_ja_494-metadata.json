@@ -16,5 +16,32 @@
     "Jataka Together with Its Commentary 4_ V. Fausböll, 1887",
     "Karma and Rebirth in Classical Indian Traditions_Wendy Doniger O'Flaherty, Ed., 1980_(a)",
     "Questions of King Milinda_T. W. Rhys Davids, 1890"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 494"
+    },
+    "titles": {
+      "original": "Sādhinajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul13.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

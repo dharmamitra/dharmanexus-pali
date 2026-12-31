@@ -11,5 +11,33 @@
     "Pali Literature…Canonical Literature in Prakrit and Sanskrit of all Hinayana Schools of Buddhism_K. R. Norman, 1983",
     "Bareau_Les récits canoniques du Cariyāpiṭaka et les Jātaka Pāli",
     "Paramis paramitas in Theravada and Mahayana_WAR YAR MEIN DA, 2015"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cp 35"
+    },
+    "titles": {
+      "original": "Mahālomahaṁsacariya"
+    },
+    "location": {
+      "section": "Cariyāpiṭaka (cp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0512m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -15,5 +15,32 @@
     "Philological Approach to Buddhism_K.R. Norman",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Williams_Buddhism_Critical Concepts in Religious Studies-v1_Origins"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 3.6",
+      "pts": "Snp 91"
+    },
+    "titles": {
+      "original": "Sabhiya Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

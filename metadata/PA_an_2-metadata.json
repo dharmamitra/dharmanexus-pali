@@ -9,5 +9,29 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "Great Disciples of the Buddha. Their Lives, Their Works, Their Legacy_Nyanaponika Thera, Hellmuth Hecker, Bhikkhu Bodhi, 2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 2"
+    },
+    "titles": {
+      "original": "Dukanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

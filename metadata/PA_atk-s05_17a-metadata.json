@@ -15,5 +15,32 @@
     "Logic and Epistemology in Theravada (Theravada Nyaya)_ Hegoda Khemananda, 1993",
     "Study of the concept of loving kindness_SI TI LA, 2014",
     "Vélez de Cea_Emptiness in Pali and Nagarjuna"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0517a"
+    },
+    "titles": {
+      "original": "Paṭisambhidāmagga-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

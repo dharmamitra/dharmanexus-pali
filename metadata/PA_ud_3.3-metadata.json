@@ -15,5 +15,32 @@
     "Vinaya Pitaka vol 4 - Mahavagga_",
     "UDANA. Translated from the Pali_PETER MASEFIELD, 1997",
     "Ananda. Buddha’s Constant Companion_Weragoda Sarada, 2000"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 3.3",
+      "pts": "Ud 24"
+    },
+    "titles": {
+      "original": "Yasoja Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

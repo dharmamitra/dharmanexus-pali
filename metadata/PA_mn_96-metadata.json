@@ -15,5 +15,33 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Pudgalavada Buddhism. The Reality of the Indeterminate Self_Leonard C.D.C. Priestley, 1999",
     "Four Buddhist Agamas in Chinese…Counterparts in Pali Nikayas_M. Anesaki, 1908"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 96",
+      "pts": "MN ii 177"
+    },
+    "titles": {
+      "original": "Esukārī Sutta",
+      "english": "With Esukārī"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

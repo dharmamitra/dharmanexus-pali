@@ -14,5 +14,32 @@
     "Vinaya Pitaka vol 1 - Suttavibhanga_I.B Horner",
     "Buddhism and Law. An Introduction_Rebecca Redwood French, Mark A. Nathan, eds., 2014_a",
     "Shan-Chien-P'i-P'o-Sha, Sanghabhadra's Chinese Samantapasadika (on Pali Vinaya)_P.V. Bapat and A. Hirakawa, TR., 1970"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 15",
+      "pts": "MN i 95"
+    },
+    "titles": {
+      "original": "Anumāna Sutta"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0201m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

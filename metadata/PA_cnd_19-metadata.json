@@ -10,5 +10,32 @@
   "reflit_sources": [
     "Dunhuang S.2585… Chinese Buddhist Meditative Techniques and Visionary Experiences_Phra Kiattisak  Ponampon, 2018",
     "Dunhuang S. 2585...Early..Chinese Buddhist Meditative Techniques and Visionary Exp. (tathagatagarbha)_Phra Kiattisak Ponampon, 2019"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cnd 19"
+    },
+    "titles": {
+      "original": "Mogharājamāṇavapucchāniddesa"
+    },
+    "location": {
+      "section": "Cūḷaniddesa (cnd)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0516m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

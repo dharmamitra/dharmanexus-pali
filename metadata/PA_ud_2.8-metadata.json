@@ -12,5 +12,32 @@
     "Buddhist Legends. Dhammapada Commentary.Vol3_Eugene W. Burlingame, 1921",
     "Mindfully Facing Disease and Death_Analayo, 2016",
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 2.8",
+      "pts": "Ud 15"
+    },
+    "titles": {
+      "original": "Suppavāsā Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

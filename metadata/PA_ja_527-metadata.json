@@ -15,5 +15,32 @@
     "Bibliography_tib_skt_philology_Dan Martin, 2006",
     "Geschichte der altindischen Literatur_Klaus Mylius_2003 (1983)",
     "Literary History of Sanskrit Buddhism_Nariman G K_1919"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 527"
+    },
+    "titles": {
+      "original": "Ummādantījātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

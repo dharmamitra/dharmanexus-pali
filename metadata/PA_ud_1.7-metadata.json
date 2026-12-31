@@ -11,5 +11,32 @@
     "UDANA. Translated from the Pali_PETER MASEFIELD, 1997",
     "Haunting the Buddha. Indian Popular Religions and the Formation of Buddhism_Robert DeCaroli, 2004",
     "Karmasiddhi prakarana. Treatise on Action by Vasubandhu_Etienne Lamotte, Leo Pruden tr, 1987"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 1.7",
+      "pts": "Ud 4"
+    },
+    "titles": {
+      "original": "Ajakalāpaka Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

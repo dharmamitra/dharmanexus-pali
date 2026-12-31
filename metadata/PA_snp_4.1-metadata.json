@@ -18,5 +18,33 @@
     "Tournier_Eltschinger_Sernesi_Archaeologies of the Written_Indian, Tibetan, and Buddhist Studies in Honour of Cristina Scherrer-Schaub",
     "Untying the Knots in Buddhism. SELECTED ESSAYS_ALEX WAYMAN, 1997",
     "Vinaya Pitaka vol 4 - Mahavagga_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.1",
+      "pts": "Snp 151"
+    },
+    "titles": {
+      "original": "Kāma Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

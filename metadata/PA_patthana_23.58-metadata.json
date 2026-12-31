@@ -7,5 +7,32 @@
   "filename": "PA_patthana_23.58",
   "raw_metadata": "# Sanidassanattika, Ajjhattattikadvaya (Patthana 23.58)\n\n**ID:** Patthana 23.58  \n**Section:** Patthana (patthana)  \n**Collection:** Abhidhamma  \n**Title (Pali):** Sanidassanattika, Ajjhattattikadvaya  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/abh03m11.mul18.xml](https://tipitaka.org/romn/cscd/abh03m11.mul18.xml)\n\n## AI-generated Overview (from reference literature)\n\n*This overview was drafted by an AI model from the cited scholarship and catalog data and may contain errors; verify against the sources before relying on it.*\n\n*Sanidassanattika, Ajjhattattikadvaya* (Patthana 23.58) is an Abhidhamma text belonging to the *Paṭṭhāna* collection of the Pali Tipiṭaka. As its title indicates, the text treats the analytical intersection of the visible-aspect triad (*sanidassanattika*) and the internal-aspect pair of triads (*ajjhattattikadvaya*) within the conditional relations framework of the *Paṭṭhāna*.\n\n*No discussion of this text was found in the reference-literature corpus; the overview relies on catalog data.*\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Patthana 23.58"
+    },
+    "titles": {
+      "original": "Sanidassanattika, Ajjhattattikadvaya"
+    },
+    "location": {
+      "section": "Patthana (patthana)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m11.mul18.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

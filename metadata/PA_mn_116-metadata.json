@@ -14,5 +14,33 @@
     "GLOBAL RECOVERY. The Buddhist Perspective_symposium2010",
     "Walker_Unfolding Buddhism_Communal Scripts, Localized Translations, and the Work of the Dying in Cambodian Chanted Leporellos",
     "Analayo_The Buddha’s Past Life as a Princess in the Ekottarika-āgama"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 116",
+      "pts": "MN iii 68"
+    },
+    "titles": {
+      "original": "Isigili Sutta",
+      "english": "At Isigili"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

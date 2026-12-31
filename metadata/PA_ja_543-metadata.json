@@ -17,5 +17,32 @@
     "Introduction to the Study of Theravada Buddhism in Burma_Niharranjan Ray, 1946",
     "Jataka Stories in Theravada Buddhism.  Narrating the Bodhisatta Path_Naomi Appleton,  2010",
     "Scheible_Pāli Mahāvaṃsa diss"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 543"
+    },
+    "titles": {
+      "original": "Bhūridattajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

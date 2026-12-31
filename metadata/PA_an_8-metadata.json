@@ -12,5 +12,29 @@
     "Foundation History of the Nuns’ Order_Bhikkhu Analayo, 2016",
     "Diplomatic Edition and Comparative Study of the Posadhasthapanavastu of Mulasarvastivada Vinaya_Phra Weerachai Lueritthikul, 2015",
     "Long Discourses of the Buddha. Digha nikaya_Maurice Walshe, 1987"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 8"
+    },
+    "titles": {
+      "original": "Aṭṭhakanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

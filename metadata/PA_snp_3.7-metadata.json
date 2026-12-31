@@ -15,5 +15,33 @@
     "Early Buddhist Ballads and Their Relation to Older Upanishadic Literature_S.M. Katre, 1931",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "History of Indian Buddhism_Etienne Lamotte, 1988 (1958)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 3.7",
+      "pts": "Snp 102"
+    },
+    "titles": {
+      "original": "Sela Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

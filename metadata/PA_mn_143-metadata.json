@@ -19,5 +19,34 @@
     "On Presenting Characters and Representation of Persons…Characters in Narrative Suttas of the Majjhima Nikaya_ Bruno Galasek, 2016",
     "Buddhist Students manual_Christmas Humphreys, ed., 1956",
     "Truth of Rebirth And Why it Matters for Buddhist Practice_Thanissaro Bhikkhu, 2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 143",
+      "pts": "MN iii 258"
+    },
+    "titles": {
+      "original": "Anāthapiṇḍikovāda Sutta",
+      "english": "Advice to Anāthapiṇḍika"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

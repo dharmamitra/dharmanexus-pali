@@ -14,5 +14,33 @@
     "Numerical Discourses of the Buddha. A Complete Translation of the Anguttara Nikaya_Bhikkhu Bodhi, tr, 2012",
     "Karma Sonam Palmo_The possibility of female buddhas in exoteric Buddhism",
     "Encountering Buddhism. Western Psychology and Buddhist Teachings_ Seth Robert  Segall ed, 2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 115",
+      "pts": "MN iii 61"
+    },
+    "titles": {
+      "original": "Bahudhātuka Sutta",
+      "english": "Many Elements"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

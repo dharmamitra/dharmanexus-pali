@@ -15,5 +15,33 @@
     "Earliest Buddhism and Madhyamaka_David Seyfort Ruegg and Lambert Schmithausen, ed , 1990_A",
     "Ideas and Meditative Practices of Early Buddhism_Tilmann Vetter,1988",
     "Magic of the mind. Kalakarama sutta_Bhikkhu K. Nanananda"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.2",
+      "pts": "Snp 151"
+    },
+    "titles": {
+      "original": "Guhaṭṭhaka Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

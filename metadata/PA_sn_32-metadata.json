@@ -12,5 +12,32 @@
     "Book of Kindred Sayings. Samyukta Nikaya III_Mrs. Rhys Davids, 1924",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Study of the Connotation, Significance and Development of Resolve in Early Buddhism_Lim Hwee San (Shih You Xin), 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 32"
+    },
+    "titles": {
+      "original": "Valāhaka Saṁyutta",
+      "english": "Connected Discourses on Cloud Devas"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0303m.mul10.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

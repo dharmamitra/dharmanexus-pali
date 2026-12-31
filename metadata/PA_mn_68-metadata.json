@@ -16,5 +16,33 @@
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Simply This Moment. TALKS ON BUDDHIST PRACTICE_AJAHN BRAHM",
     "Women in Early Indian Buddhism. Comparative Textual Studies_Alice Collett, ed., 2014_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 68",
+      "pts": "MN i 462"
+    },
+    "titles": {
+      "original": "Naḷakapāna Sutta",
+      "english": "At Naḷakapāna"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

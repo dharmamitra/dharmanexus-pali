@@ -15,5 +15,32 @@
     "Buddhist Critical Thinking Skills_Dion Peoples, 2013",
     "Buddhist Conception of Omniscience_LAKSHUMAN PANDEY, 1972",
     "Long Discourses of the Buddha. Digha nikaya_Maurice Walshe, 1987"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 29",
+      "pts": "DN iii 117"
+    },
+    "titles": {
+      "original": "Pāsādika Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,32 @@
     "Indian Buddhism. A Survey With Bibliographical Notes_Hajime Nakamura, 1980",
     "Analayo_The Dawn of Abhidharma",
     "Jatakanidanakatha. A critical study_Sean D. Gaffney,  2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 33",
+      "pts": "DN iii 207"
+    },
+    "titles": {
+      "original": "Saṅgīti Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,32 @@
     "Early History OF THE SPREAD OF BUDDHISM AND THE BUDDHIST SCHOOLS_NALINAKSHA DUTT",
     "Shan-Chien-P'i-P'o-Sha, Sanghabhadra's Chinese Samantapasadika (on Pali Vinaya)_P.V. Bapat and A. Hirakawa, TR., 1970",
     "Rhys David and Oldenberg_Vinaya texts"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 1"
+    },
+    "titles": {
+      "original": "Mahākhandhaka",
+      "english": "The Great Chapter"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,32 @@
     "Buddhist Legends. Dhammapada Commentary.Vol1_Eugene W. Burlingame, 1921",
     "Buddhist Legends. Dhammapada Commentary.Vol2_Eugene W. Burlingame, 1921",
     "Sociology of Early Buddhism_Greg Bailey and Ian Mabbett, 2003"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 211"
+    },
+    "titles": {
+      "original": "Somadattajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

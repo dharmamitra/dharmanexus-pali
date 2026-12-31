@@ -16,5 +16,33 @@
     "Imagining a Place for Buddhism. Literary Culture and Religious Community in Tamil-Speaking South India_ANNE E. MONIUS, 2001",
     "Neelis_Early Buddhist Transmission and Trade Networks",
     "Analytical Study of Concept of Dhamma as Natural Law in Theravada_Phramaha Somphong Santacitto Phaengcharoen, 2549 (2006)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0506a"
+    },
+    "titles": {
+      "original": "Vimānavatthu-aṭṭhakathā",
+      "english": "Elucidation of the Intrinsic Meaning: The Commentary on the Vimāna Stories"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:narrative",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

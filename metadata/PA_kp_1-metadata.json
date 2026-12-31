@@ -12,5 +12,34 @@
     "Felicitation Volume to NARADA MAHATHERA_Piyadassi Thera,ed., 1979_a",
     "Buddhist Funeral Cultures of Southeast Asia and China_Paul S. Williams, Patrice Ladwig, 2012",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kp 1",
+      "pts": "Kp 1"
+    },
+    "titles": {
+      "original": "Saraṇattaya"
+    },
+    "location": {
+      "section": "Khuddakapāṭha (kp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0501m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:prayer",
+      "genre:ritual",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

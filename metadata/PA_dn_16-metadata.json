@@ -17,5 +17,33 @@
     "Maha Parinibbana Sutta_Piya Tan, 2004, 2008",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen",
     "Theravada Buddhism. Continuity, Diversity, and Identity_Kate Crosby, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 16",
+      "pts": "DN ii 72"
+    },
+    "titles": {
+      "original": "Mahāparinibbāna Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

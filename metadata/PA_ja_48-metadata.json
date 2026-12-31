@@ -12,5 +12,32 @@
     "Jataka Stories in Theravada Buddhism.  Narrating the Bodhisatta Path_Naomi Appleton,  2010",
     "Prakrit Dhammapada_BENIMADHAB BARUA, 1921",
     "Pye_Skillful Means_A Mahayana Buddhist Concept"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 48"
+    },
+    "titles": {
+      "original": "Vedabbajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,33 @@
     "Indian Way  An Introduction to the Philosophies & Religions of India-Routledge_John M Koller, 2016",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen",
     "On Presenting Characters and Representation of Persons…Characters in Narrative Suttas of the Majjhima Nikaya_ Bruno Galasek, 2016"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 72",
+      "pts": "MN i 483"
+    },
+    "titles": {
+      "original": "Aggivaccha Sutta",
+      "english": "With Vacchagotta on Fire"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

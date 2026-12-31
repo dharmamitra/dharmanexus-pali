@@ -11,5 +11,31 @@
     "Horner_Book of the Discipline (Vinaya-Pitaka). Vol. VI",
     "Survey of Vinaya Literature Vol.1_Charles S. Prebish, 1994",
     "Tradition and Development in the Mo-ho-seng-ch’i-lu (Mahasamghika)_Kang-yuan Sung, 1999"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 10"
+    },
+    "titles": {
+      "original": "Kosambakakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

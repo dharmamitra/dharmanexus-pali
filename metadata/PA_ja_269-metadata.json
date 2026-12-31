@@ -12,5 +12,32 @@
     "Vinaya Pitaka vol 4 - Mahavagga_",
     "Popular Buddhist Texts from Nepal_ Narratives and Rituals of Newar Buddhism_Todd Thornton Lewis, Labh Ratna Tuladha, 2000",
     "Williams_Buddhism_Critical Concepts in Religious Studies-v7_South and South East Asia"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 269"
+    },
+    "titles": {
+      "original": "Sujātajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

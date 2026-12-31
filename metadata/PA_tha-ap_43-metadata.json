@@ -11,5 +11,33 @@
     "Buddha in Theravada Buddhism_Toshiichi Endo, 1997, 2002",
     "Vedantic Buddhism of the Buddha. A Collection of Historical Texts_James George Jennings, 1948",
     "Walters_Buddha's mother's story"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tha-Ap 43"
+    },
+    "titles": {
+      "original": "Bhāgineyyupālittheraapadāna"
+    },
+    "location": {
+      "section": "Therāpadāna (tha-ap)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0510m1.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

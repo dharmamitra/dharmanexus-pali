@@ -10,5 +10,31 @@
   "reflit_sources": [
     "Itivuttaka_Ernst Windisch, 1889",
     "Abhidharmakosabhasyam_English. vol.3_L. De LA Vallee Poussin_Pruden,tr"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 105 (It 4.6 PTS It 109)"
+    },
+    "titles": {
+      "original": "Taṇhuppāda Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,32 @@
     "Buddhist Monastic Life According to the Texts of the Theravada Tradition_Mohan Wijayaratna, 1990",
     "Treasury of Truth Illustrated. Dhammapada_Weragoda Sarada Thero",
     "Vinaya Pitaka vol 4 - Mahavagga_"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.6",
+      "pts": "Snp 49"
+    },
+    "titles": {
+      "original": "Kapilasutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

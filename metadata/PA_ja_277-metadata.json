@@ -12,5 +12,32 @@
     "Jataka Together with Its Commentary 7_ V. Fausböll, 1897",
     "Development of Buddhism in Uttar Pradesh_Nalinaksha Dutt, 1956",
     "Early Buddhist Art in India_G.C. Chauley, 1998"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 277"
+    },
+    "titles": {
+      "original": "Romakajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

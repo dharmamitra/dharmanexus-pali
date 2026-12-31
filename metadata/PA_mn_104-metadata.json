@@ -13,5 +13,33 @@
     "Characterization of Ananda in Pali Canon of Theravada. Hagiographic Study_Michael Freedman, 1977",
     "Maha Parinibbana Sutta_Piya Tan, 2004, 2008",
     "Utilization and Application of the Sangiti Sutta. PhD Dissertation Review_Dion Peoples"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 104",
+      "pts": "MN ii 243"
+    },
+    "titles": {
+      "original": "Sāmagāma Sutta",
+      "english": "At Sāmagāma"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

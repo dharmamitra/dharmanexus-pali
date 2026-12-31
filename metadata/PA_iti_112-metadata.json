@@ -10,5 +10,31 @@
   "reflit_sources": [
     "Linguistic Ambiguities, the Transmissional Process, and the Earliest Recoverable Language of Buddhism_Bryan Geoffrey Levman, 2014",
     "Etudes bouddhiques offertes a Jacques May a l'occasion de son soixante cinquieme anniversaire_Tillemans, ed.,1992"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 112 (It 4.13 PTS It 121)"
+    },
+    "titles": {
+      "original": "Loka Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,33 @@
     "Buddhist Forum_v4 (1994–96)",
     "Collins_Nirvana and other Buddhist felicities",
     "Buddhist Doctrine of Momentariness. Survey of Origins and Early Phase of this Doctrine to Vasubandhu_Alexander von Rospatt, 1995"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bv 3"
+    },
+    "titles": {
+      "original": "Dīpaṅkarabuddhavaṁsa"
+    },
+    "location": {
+      "section": "Buddhavaṁsa (bv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0511m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

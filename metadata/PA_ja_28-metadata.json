@@ -15,5 +15,32 @@
     "Jataka Together with Its Commentary 1_ V. Fausböll, 1877",
     "Linguistic Ambiguities, the Transmissional Process, and the Earliest Recoverable Language of Buddhism_Bryan Geoffrey Levman, 2014",
     "History of Indian Literature, Vol. VII Buddhist and Jaina, Fasc. 2 Pali Literature incl.. Prakrit.._Kenneth Roy Norman Jan Gonda, Ed"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 28"
+    },
+    "titles": {
+      "original": "Nandivisālajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

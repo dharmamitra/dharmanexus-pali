@@ -14,5 +14,32 @@
     "PIATS-06-Fagernes-1992-v2",
     "Skilling_Theravādin literature in Tibetan translation",
     "Buddhism. Critical Concepts in Religious - Volume 1_Paul Williams_A"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 20",
+      "pts": "DN ii 253"
+    },
+    "titles": {
+      "original": "Mahāsamaya Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

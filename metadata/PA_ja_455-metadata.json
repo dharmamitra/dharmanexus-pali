@@ -13,5 +13,32 @@
     "Buddhist Legends. Dhammapada Commentary.Vol3_Eugene W. Burlingame, 1921",
     "Buddhist meditation_Conze, 1956",
     "Cariyapitaka_Richard Morris, 1882"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 455"
+    },
+    "titles": {
+      "original": "Mātuposakajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul10.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

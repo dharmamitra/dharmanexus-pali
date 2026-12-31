@@ -9,5 +9,32 @@
   "reflit_confidence": "medium",
   "reflit_sources": [
     "Clarke_Parajika Penance in Indian Buddhist Monasticisms"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika Vin07t"
+    },
+    "titles": {
+      "original": "Vinayapiṭake Vimativinodanī-ṭīkā"
+    },
+    "location": {
+      "section": "Tikā Vimativinodanī (tika-vin07)"
+    },
+    "edition": {
+      "collection": "Tika-Vinaya",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

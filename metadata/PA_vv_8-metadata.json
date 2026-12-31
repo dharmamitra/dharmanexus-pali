@@ -7,5 +7,33 @@
   "filename": "PA_vv_8",
   "raw_metadata": "# Tatiyanāvāvimānavatthu (Vv 8)\n\n**ID:** Vv 8  \n**Section:** Vimānavatthu (vv)  \n**Collection:** Sutta  \n**Title (Pali):** Tatiyanāvāvimānavatthu  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0506m.mul0.xml](https://tipitaka.org/romn/cscd/s0506m.mul0.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Full parallels: Vv 6 Paṭhamanāvāvimānavatthu; Vv 7 Dutiyanāvāvimānavatthu\n- Resembling parallels: Ne 37 Sāsanapaṭṭhāna\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vv 8"
+    },
+    "titles": {
+      "original": "Tatiyanāvāvimānavatthu"
+    },
+    "location": {
+      "section": "Vimānavatthu (vv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0506m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

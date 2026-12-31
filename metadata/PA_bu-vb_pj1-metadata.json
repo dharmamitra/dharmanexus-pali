@@ -11,5 +11,32 @@
     "Sexuality in Classical South Asian Buddhism_Jose Ignacio Cabezon, 2017",
     "Langenberg_Love, Unknowing, and Female Filth_The Buddhist Discourse of Birth as a Vector of Social Change for Monastic Women in Premodern South Asia",
     "Untersuchungen zur Buddhistischen Literatur. Gustav Roth, gewidmet_Bechert, Bretfeld, Kieffer-Pülz, eds., 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pj1"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pārājika 1",
+      "english": "The training rule on sexual intercourse"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin01m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

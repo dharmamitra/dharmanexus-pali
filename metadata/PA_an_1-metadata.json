@@ -15,5 +15,29 @@
     "Great Disciples of the Buddha. Their Lives, Their Works, Their Legacy_Nyanaponika Thera, Hellmuth Hecker, Bhikkhu Bodhi, 2003",
     "Origins and early History of Maharatnakuta Tradition of Mahayana. Study of Ratnarasi-Sutra. Vol 1_Jonathan A. Silk, 1994",
     "Buddhism, Colonialism and the Boundaries of Religion. Theravada Buddhism in Burma, 1885-1920_ Alicia Marie Turner, 2009"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 1"
+    },
+    "titles": {
+      "original": "Ekakanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,32 @@
     "Buddhist Legends. Dhammapada Commentary.Vol1_Eugene W. Burlingame, 1921",
     "Buddhist Legends. Dhammapada Commentary.Vol3_Eugene W. Burlingame, 1921",
     "Loukota_The Goods that Cannot Be Stolen_Mercantile Faith in Kumāralāta's Garland of Examples Adorned by Poetic Fancy"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 125"
+    },
+    "titles": {
+      "original": "Kaṭāhakajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

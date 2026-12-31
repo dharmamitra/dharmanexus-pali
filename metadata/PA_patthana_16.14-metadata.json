@@ -7,5 +7,33 @@
   "filename": "PA_patthana_16.14",
   "raw_metadata": "# Kusalattika, Chagocchakaduka (Patthana 16.14)\n\n**ID:** Patthana 16.14  \n**Section:** Patthana (patthana)  \n**Collection:** Abhidhamma  \n**Title (Pali):** Kusalattika, Chagocchakaduka  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/abh03m11.mul11.xml](https://tipitaka.org/romn/cscd/abh03m11.mul11.xml)\n\n## AI-generated Overview (from reference literature)\n\n*This overview was drafted by an AI model from the cited scholarship and catalog data and may contain errors; verify against the sources before relying on it.*\n\n*Kusalattika, Chagocchakaduka* (Patthana 16.14) is an Abhidhamma text located within the *Paṭṭhāna* section of the Pali Tipiṭaka.\n\n*No discussion of this text was found in the reference-literature corpus; the overview relies on catalog data.*\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Patthana 16.14"
+    },
+    "titles": {
+      "original": "Kusalattika, Chagocchakaduka"
+    },
+    "location": {
+      "section": "Patthana (patthana)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m11.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "genre:sutra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -16,5 +16,32 @@
     "Nature of Buddhist Ethics_Damien Keown, 1992 ",
     "Plants in Early Buddhism and the Far Eastern Idea of Buddha-Nature of Grasses and Trees_Lambert Schmithausen, 2009 ",
     "Problem of the Sentience of Plants in Earliest Buddhism_Lambert Schmithausen, 1991 "
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bu-Vb Pc11"
+    },
+    "titles": {
+      "original": "Bhikkhu Vibhaṅga Pācittiya 11",
+      "english": "Destroying plants"
+    },
+    "location": {
+      "section": "Bhikkhu Vibhaṅga (bu-vb)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m1.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

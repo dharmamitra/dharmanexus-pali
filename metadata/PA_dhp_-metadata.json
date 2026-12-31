@@ -16,5 +16,31 @@
     "Jatakanidanakatha. A critical study_Sean D. Gaffney,  2003",
     "Buddhist Literature of Ancient Gandhara_Richard Salomon, 2018",
     "Indian Buddhism. A Survey With Bibliographical Notes_Hajime Nakamura, 1980"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Dhp"
+    },
+    "titles": {
+      "original": "Dhammapada"
+    },
+    "location": {
+      "section": "Dhammapada (dhp)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

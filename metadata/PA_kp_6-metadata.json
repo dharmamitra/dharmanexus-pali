@@ -18,5 +18,33 @@
     "Princeton Dictionary of Buddhism_Buswell & Lopez 2014_",
     "Rebirth in Early Buddhism & Current Research_Bhikkhu Analayo, 2018",
     "Zen and the Taming of the Bull_Walpola Rahula, 1978"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kp 6",
+      "pts": "Kp 6"
+    },
+    "titles": {
+      "original": "Ratana Sutta"
+    },
+    "location": {
+      "section": "Khuddakapāṭha (kp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0501m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:prayer",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

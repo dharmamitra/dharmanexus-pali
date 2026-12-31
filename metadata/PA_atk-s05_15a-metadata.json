@@ -11,5 +11,31 @@
     "History of Indian Literature, Vol. VII Buddhist and Jaina, Fasc. 2 Pali Literature incl.. Prakrit.._Kenneth Roy Norman Jan Gonda, Ed",
     "Early History of Buddhism in Ceylon_E. W. Adikaram, 1946",
     "Buddhist analysis of matter_Y. Karunadasa, 1967"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk S0515a"
+    },
+    "titles": {
+      "original": "Mahāniddesa-aṭṭhakathā"
+    },
+    "location": {
+      "section": "Aṭṭhakathā Khuddakanikāya (atk-s05)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

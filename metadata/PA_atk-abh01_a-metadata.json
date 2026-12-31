@@ -14,5 +14,34 @@
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Portrait of a Landscape. Depictions of the Meru Cosmos in Buddhist Art & Culture_Eric Huntington, 2013",
     "Linguistic Ambiguities, the Transmissional Process, and the Earliest Recoverable Language of Buddhism_Bryan Geoffrey Levman, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Atk Abh01a"
+    },
+    "titles": {
+      "original": "Dhammasaṅgaṇi-aṭṭhakathā",
+      "english": "The Expositor"
+    },
+    "location": {
+      "section": "Aṭṭhasālinī-aṭṭhakathā (atk-abh01)"
+    },
+    "edition": {
+      "collection": "Atthakatha-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

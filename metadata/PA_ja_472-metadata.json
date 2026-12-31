@@ -16,5 +16,32 @@
     "Riven by Lust. Incest and Schism in Indian Buddhist Legend and Historiography_Jonathan A. Silk, 2009",
     "Synoptic Presentation of the Pusa chu tai jing, the Bodhisattva Womb Sutra. Part II_Elsa I. Legittimo, 2006_OCR",
     "TIBETAN STUDIES IN HONOUR OF HUGH RICHARDSON_Michael Aris and Aung San Suu Kyi, ed, 1979"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 472"
+    },
+    "titles": {
+      "original": "Mahāpadumajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

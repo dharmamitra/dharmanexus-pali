@@ -10,5 +10,31 @@
   "reflit_sources": [
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Philosophy of Desire in the Buddhist Pali Canon_David Webster, 2005"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 15 (It 1.15 PTS It 8)"
+    },
+    "titles": {
+      "original": "Taṇhāsaṁyojana Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

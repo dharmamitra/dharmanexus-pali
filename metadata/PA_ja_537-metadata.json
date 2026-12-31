@@ -18,5 +18,32 @@
     "Buddhist Virtues in Socio-Economic Development. 8th International Buddhist Conference, Vesak 2554-2011",
     "Imagining a Place for Buddhism. Literary Culture and Religious Community in Tamil-Speaking South India_ANNE E. MONIUS, 2001",
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 537"
+    },
+    "titles": {
+      "original": "Mahāsutasomajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -11,5 +11,32 @@
     "Chronology of the Pali Canon. The case of the aorists_Paul Kingsbury, 2002",
     "Feeding the Ancestors. Ancestor Worship in Ancient Hinduism and Buddhism_Matthew Rae Sayers, 2008",
     "Feeding the Dead. Ancestor Worship in Ancient India_Matthew R. Sayers (2013)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pv 4"
+    },
+    "titles": {
+      "original": "Piṭṭhadhītalikapetavatthu"
+    },
+    "location": {
+      "section": "Petavatthu (pv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0507m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

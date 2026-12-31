@@ -17,5 +17,32 @@
     "Face to Face with the Absent Buddha. Formation of Buddhist Aniconic Art_KLEMENS KARLSSON, 1999",
     "Few Good Women. Study of Liu Du Ji Jing (..Six Perfections)..Literary, Artistic and Gender Perspectives (Jataka)_Ching-mei Shyu, 2008",
     "History of Buddhism in Ceylon. Anuradhapura period, 3d century BC-10th century AD_Walpola Rahula, 1956"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 407"
+    },
+    "titles": {
+      "original": "Mahākapijātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul6.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

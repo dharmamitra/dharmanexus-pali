@@ -7,5 +7,34 @@
   "filename": "PA_bv_18",
   "raw_metadata": "# Siddhatthabuddhavaṁsa (Bv 18)\n\n**ID:** Bv 18  \n**Section:** Buddhavaṁsa (bv)  \n**Collection:** Sutta  \n**Title (Pali):** Siddhatthabuddhavaṁsa  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0511m.mul17.xml](https://tipitaka.org/romn/cscd/s0511m.mul17.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Bv 18"
+    },
+    "titles": {
+      "original": "Siddhatthabuddhavaṁsa"
+    },
+    "location": {
+      "section": "Buddhavaṁsa (bv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0511m.mul17.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

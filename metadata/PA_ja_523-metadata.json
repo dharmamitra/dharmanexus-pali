@@ -19,5 +19,32 @@
     "Jataka Together with Its Commentary 5_ V. Fausböll, 1891",
     "Sakra in Early Buddhist Art_Leona Anderson_1978",
     "Selected Papers on Pali Studies_Oskar von Hinüber, 1994"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 523"
+    },
+    "titles": {
+      "original": "Alambusājātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0514m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

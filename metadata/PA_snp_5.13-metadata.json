@@ -11,5 +11,33 @@
     "Suttanipata_PTS_Anderson and Smith,1913",
     "Pali Language and Literature_Kanai Lal Hazra, 1994",
     "Group of Discourses (Sutta Nipata)_K. R. Norman, 1997-2001"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 5.13",
+      "pts": "Snp 213"
+    },
+    "titles": {
+      "original": "Bhadrāvudhamāṇavapucchā"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

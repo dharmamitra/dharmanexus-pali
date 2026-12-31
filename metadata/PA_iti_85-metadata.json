@@ -11,5 +11,31 @@
     "Buddhism and Jainism_K. T. S. Sarao, Jeffery D. Long, eds., 2017",
     "Mindfulness of Breathing (Anapanasati)_Bhikkhu Nanamoli, 1952",
     "Study of Sukkhavipassaka in Pali Buddhism_Tzungkuen Wen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 85 (It 3.36 PTS It 80)"
+    },
+    "titles": {
+      "original": "Asubhānupassī Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -7,5 +7,32 @@
   "filename": "PA_cnd_10",
   "raw_metadata": "# Upasīvamāṇavapucchāniddesa (Cnd 10)\n\n**ID:** Cnd 10  \n**Section:** Cūḷaniddesa (cnd)  \n**Collection:** Sutta  \n**Title (Pali):** Upasīvamāṇavapucchāniddesa  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0516m.mul1.xml](https://tipitaka.org/romn/cscd/s0516m.mul1.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Passage-level parallels: Cnd 23 Khaggavisāṇasuttaniddesa; Mnd 16 Sāriputtasuttaniddesa; Mnd 14 Tuvaṭakasuttaniddesa; Cnd 19 Mogharājamāṇavapucchāniddesa; Cnd 9 Dhotakamāṇavapucchāniddesa; Ps 1.4 Indriyakathā; Ps 1.1 Ñāṇakathā\n- Resembling parallels: Mnd 10 Purābhedasuttaniddesa\n- Mentioned in: Snp 5.7 (PTS Snp 205) Upasīvamāṇavapucchā; Cnd 2 Pucchā\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cnd 10"
+    },
+    "titles": {
+      "original": "Upasīvamāṇavapucchāniddesa"
+    },
+    "location": {
+      "section": "Cūḷaniddesa (cnd)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0516m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

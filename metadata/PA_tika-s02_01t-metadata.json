@@ -10,5 +10,31 @@
   "reflit_sources": [
     "On Bodhisattva Path in Gandhara...Fragment 4 and 11 from Bajaur Collection of Kharosthi Manuscripts_Andrea Schlosser, 2016",
     "PA_tika-s02_01t catalog record"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika S0201t"
+    },
+    "titles": {
+      "original": "Majjhimanikāye Mūlapaṇṇāsa-ṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Majjhimanikāya (tika-s02)"
+    },
+    "edition": {
+      "collection": "Tika-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

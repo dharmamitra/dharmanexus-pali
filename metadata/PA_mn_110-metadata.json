@@ -15,5 +15,33 @@
     "Buddhist Philosophy and the Ideals of Environmentalism_Colette Sciberras",
     "Pressing Out Pure Honey. A Practitioner’s Study Guide (Majjhima Nikaya )_Sharda Rogell, 2003",
     "Text And Context. Hermeneutical Study of Ways The Buddha Answers Questions_Ngoc Cuong Le, 2018"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 110",
+      "pts": "MN iii 20"
+    },
+    "titles": {
+      "original": "Cūḷapuṇṇama Sutta",
+      "english": "The Shorter Discourse on the Full-Moon Night"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0203m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

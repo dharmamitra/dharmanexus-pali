@@ -17,5 +17,33 @@
     "Divine Stories. Divyavadana, Part 1_Andy Rotman, 2013",
     "Sutta-Nipata  New Translation from the Pali Canon_H  Saddhatissa,  2013",
     "Buddhist Philosophy of the Middle. Essays on Indian and Tibetan Madhyamaka_David Seyfort Ruegg, 2010_a"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 3.3",
+      "pts": "Snp 78"
+    },
+    "titles": {
+      "original": "Subhāsita Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,32 @@
     "Jataka Together with Its Commentary 3_ V. Fausböll, 1883",
     "Buddha and His Teachings_Narada Mahathera_Revised 2008",
     "Paramis paramitas in Theravada and Mahayana_WAR YAR MEIN DA, 2015"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 362"
+    },
+    "titles": {
+      "original": "Sīlavīmaṁsajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

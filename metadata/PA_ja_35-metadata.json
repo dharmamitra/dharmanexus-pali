@@ -14,5 +14,31 @@
     "Indian Epigraphy. A Guide to the Study of Inscriptions in Sanskrit, Prakrit, and Other Indo-Aryan Languages_Richard Salomon, 1998",
     "Söhnen-Thieme_Buddhist tales in the Mahabharata",
     "Paramis paramitas in Theravada and Mahayana_WAR YAR MEIN DA, 2015"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 35"
+    },
+    "titles": {
+      "original": "Vaṭṭakajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

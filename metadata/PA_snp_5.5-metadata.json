@@ -13,5 +13,33 @@
     "Sutta-Nipata  New Translation from the Pali Canon_H  Saddhatissa,  2013",
     "Suttanipata_PTS_Anderson and Smith,1913",
     "ALAYAVIJNANA. On Origin and the Early Development of a Central Concept of Yogacara Philosophy. Part II. Notes, etc_Lambert Schmithausen"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 5.5",
+      "pts": "Snp 201"
+    },
+    "titles": {
+      "original": "Mettagūmāṇavapucchā"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

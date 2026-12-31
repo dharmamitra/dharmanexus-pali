@@ -13,5 +13,29 @@
     "Analayo_The Dawn of Abhidharma",
     "Mindfully Facing Disease and Death_Analayo, 2016",
     "Science of Sukha. A Scientific Theory on the Buddhist Concept of Happiness and Human Development_Zachary David Walsh, 2013"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "AN 5"
+    },
+    "titles": {
+      "original": "Pañcakanipāta"
+    },
+    "location": {
+      "section": "Aṅguttaranikāya (an)"
+    },
+    "edition": {
+      "collection": "Sutta"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -12,5 +12,33 @@
     "Buddha and the Shape of Belief. Indic Visual Jatakamalas, vol.1_Leela Aditi Wood, 2005",
     "Four Avadanas from the Gilgit Manuscripts_Hisashi MATSUMURA, 1980",
     "Vedantic Buddhism of the Buddha. A Collection of Historical Texts_James George Jennings, 1948"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Cp 9"
+    },
+    "titles": {
+      "original": "Vessantaracariya"
+    },
+    "location": {
+      "section": "Cariyāpiṭaka (cp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0512m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

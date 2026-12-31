@@ -7,5 +7,31 @@
   "filename": "PA_iti_110",
   "raw_metadata": "# Cara Sutta (Iti 110 (It 4.11 PTS It 115))\n\n**ID:** Iti 110 (It 4.11 PTS It 115)  \n**Section:** Itivuttaka (iti)  \n**Collection:** Sutta  \n**Title (Pali):** Cara Sutta  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0504m.mul3.xml](https://tipitaka.org/romn/cscd/s0504m.mul3.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n\n**Parallels and text reuse**\n\n- Full parallels: AN 4.11 Carasutta\n",
   "reflit_confidence": "high",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 110 (It 4.11 PTS It 115)"
+    },
+    "titles": {
+      "original": "Cara Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -7,5 +7,33 @@
   "filename": "PA_vv_56",
   "raw_metadata": "# Paṭhamakaraṇīyavimānavatthu (Vv 56)\n\n**ID:** Vv 56  \n**Section:** Vimānavatthu (vv)  \n**Collection:** Sutta  \n**Title (Pali):** Paṭhamakaraṇīyavimānavatthu  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/s0506m.mul1.xml](https://tipitaka.org/romn/cscd/s0506m.mul1.xml)\n\n## AI-generated Overview (from reference literature)\n\n*This overview was drafted by an AI model from the cited scholarship and catalog data and may contain errors; verify against the sources before relying on it.*\n\n The secondary literature collected in this dossier contains no dedicated discussions of this specific text.\n\n*No discussion of this text was found in the reference-literature corpus; the overview relies on catalog data.*\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Vv 56"
+    },
+    "titles": {
+      "original": "Paṭhamakaraṇīyavimānavatthu"
+    },
+    "location": {
+      "section": "Vimānavatthu (vv)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0506m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

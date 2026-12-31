@@ -14,5 +14,32 @@
     "Somatics of Liberation. Ideas about Embodiment in Buddhism from its Origin to 5.c_Michael David Radich, 2007_OCR",
     "Vedantic Buddhism of the Buddha. A Collection of Historical Texts_James George Jennings, 1948",
     "Linguistic Ambiguities, the Transmissional Process, and the Earliest Recoverable Language of Buddhism_Bryan Geoffrey Levman, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 24",
+      "pts": "DN iii 1"
+    },
+    "titles": {
+      "original": "Pāthika Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0103m.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -7,5 +7,32 @@
   "filename": "PA_patthana_16.25",
   "raw_metadata": "# Kusalattika, Piṭṭhiduka (Patthana 16.25)\n\n**ID:** Patthana 16.25  \n**Section:** Patthana (patthana)  \n**Collection:** Abhidhamma  \n**Title (Pali):** Kusalattika, Piṭṭhiduka  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/cscd/abh03m11.mul11.xml](https://tipitaka.org/romn/cscd/abh03m11.mul11.xml)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": "medium",
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Patthana 16.25"
+    },
+    "titles": {
+      "original": "Kusalattika, Piṭṭhiduka"
+    },
+    "location": {
+      "section": "Patthana (patthana)"
+    },
+    "edition": {
+      "collection": "Abhidhamma",
+      "link": "https://tipitaka.org/romn/cscd/abh03m11.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

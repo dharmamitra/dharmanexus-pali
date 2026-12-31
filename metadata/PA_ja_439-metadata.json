@@ -13,5 +13,32 @@
     "Early Development of Buddhism in the Red River Delta Basin, Jiaozhi…Sogdian-Jiaozhi Buddhist Monk Kang Senghui_Trung Huynh, 2016",
     "Karmavibhanga_Noriyuki Kudo, 2004",
     "Mithologie des Buddhismus in Tibet und Mongolei. Fuhrer durch die lamaistische Sammlung  E. Uchtomskij_Albert Grunwedel (1900)"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 439"
+    },
+    "titles": {
+      "original": "Catudvārajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

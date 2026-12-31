@@ -9,5 +9,34 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "PA_tha-ap_518"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tha-Ap 518"
+    },
+    "titles": {
+      "original": "Ajjunapupphiyattheraapadāna"
+    },
+    "location": {
+      "section": "Therāpadāna (tha-ap)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0510m2.mul9.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

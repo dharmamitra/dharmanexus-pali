@@ -16,5 +16,31 @@
     "Zen and the Taming of the Bull_Walpola Rahula, 1978",
     "Buddhist Monastic Life According to the Texts of the Theravada Tradition_Mohan Wijayaratna, 1990",
     "Handbook of Pali Literature_Oskar von Hinüber, 1996"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 6"
+    },
+    "titles": {
+      "original": "Bhesajjakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m2.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

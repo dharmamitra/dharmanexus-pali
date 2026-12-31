@@ -16,5 +16,33 @@
     "STUDY OF TIIE CONCEPT OF CITTA AS DEPICTED IN TIIE PALI TIPITAKA_Bhikkhu T.M.T. NGUYEN VAN THUONG",
     "Tournier_Eltschinger_Sernesi_Archaeologies of the Written_Indian, Tibetan, and Buddhist Studies in Honour of Cristina Scherrer-Schaub",
     "Conceptualising a Bodhisattva-Spirit-Oriented Counselling Framework Inspired by the Vimalakirti Nirdesa Sutra_CHENG, Fung Kei, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "DN 19",
+      "pts": "DN ii 220"
+    },
+    "titles": {
+      "original": "Mahāgovinda Sutta"
+    },
+    "location": {
+      "section": "Dīghanikāya (dn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0102m.mul5.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

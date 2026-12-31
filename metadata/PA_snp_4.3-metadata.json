@@ -17,5 +17,33 @@
     "Dhammapada_F. MAX MÜLLER, 1881",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Mahaprajnaparamitasastra-Vol-4_ÉTIENNE LAMOTTE, tr"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.3",
+      "pts": "Snp 153"
+    },
+    "titles": {
+      "original": "Duṭṭhaṭṭhaka Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

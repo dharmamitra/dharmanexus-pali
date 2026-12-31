@@ -11,5 +11,32 @@
     "Exalted-Utterances. Udàna_Anandajoti Bhikkhu, 2007",
     "From Craving to Liberation. Excursions into the Thought-world of the Pali Discourses (1)_Analayo",
     "UDANA. Translated from the Pali_PETER MASEFIELD, 1997"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 5.7",
+      "pts": "Ud 60"
+    },
+    "titles": {
+      "original": "Kaṅkhārevata Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

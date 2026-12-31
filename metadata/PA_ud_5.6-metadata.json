@@ -12,5 +12,32 @@
     "Linguistic Ambiguities, the Transmissional Process, and the Earliest Recoverable Language of Buddhism_Bryan Geoffrey Levman, 2014",
     "Madhyamaka and Yogacara. Allies or Rivals_Jay L. Garfield, Jan Westerhoff, 2015_A",
     "O'Neill_Self-Referential Passages in Mahāyāna Sutra Literature"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ud 5.6",
+      "pts": "Ud 57"
+    },
+    "titles": {
+      "original": "Soṇa Sutta"
+    },
+    "location": {
+      "section": "Udāna (ud)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0503m.mul4.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -10,5 +10,34 @@
   "reflit_sources": [
     "Early Buddhist Ballads and Their Relation to Older Upanishadic Literature_S.M. Katre, 1931",
     "Bendall_Catalogue of Sanskrit, Pali, and Prakrit books in the British museum acquired during the years 1876-92"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 2.11",
+      "pts": "Snp 58"
+    },
+    "titles": {
+      "original": "Rāhula Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:instruction",
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

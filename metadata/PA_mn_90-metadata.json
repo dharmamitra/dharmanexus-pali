@@ -16,5 +16,33 @@
     "On Presenting Characters and Representation of Persons…Characters in Narrative Suttas of the Majjhima Nikaya_ Bruno Galasek, 2016",
     "Studies in the Orgins of Buddhism_Govind Chandra Pande, 1974",
     "Text And Context. Hermeneutical Study of Ways The Buddha Answers Questions_Ngoc Cuong Le, 2018"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "MN 90",
+      "pts": "MN ii 125"
+    },
+    "titles": {
+      "original": "Kaṇṇakatthala Sutta",
+      "english": "At Kaṇṇakatthala"
+    },
+    "location": {
+      "section": "Majjhimanikāya (mn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0202m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

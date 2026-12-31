@@ -12,5 +12,32 @@
     "Reference Table of Pali Literature_Bhikkhu Nyanatusita, 2008",
     "Ronkin_Early Buddhist Metaphysics",
     "Sarvastivada Abhidharma_Dhammajoti, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika Abh04t"
+    },
+    "titles": {
+      "original": "Dhammasaṅgaṇī-anuṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Dhammasaṅgaṇī-anuṭīkā (tika-abh04)"
+    },
+    "edition": {
+      "collection": "Tika-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

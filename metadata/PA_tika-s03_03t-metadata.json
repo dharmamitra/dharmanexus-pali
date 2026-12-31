@@ -7,5 +7,31 @@
   "filename": "PA_tika-s03_03t",
   "raw_metadata": "# Saṃyuttanikāye Khandhavaggaṭīkā (Tika S0303t)\n\n**ID:** Tika S0303t  \n**Section:** Tīkā Saṁyuttanikāya (tika-s03)  \n**Collection:** Tika-Sutta  \n**Title (Pali):** Saṃyuttanikāye Khandhavaggaṭīkā  \n**tipitaka.org (CST):** [https://tipitaka.org/romn/](https://tipitaka.org/romn/)\n\n## AI-generated Overview (from reference literature)\n\nNo reliable discussion of this text was found in the reference-literature corpus.\n",
   "reflit_confidence": null,
-  "reflit_sources": []
+  "reflit_sources": [],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika S0303t"
+    },
+    "titles": {
+      "original": "Saṃyuttanikāye Khandhavaggaṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Saṁyuttanikāya (tika-s03)"
+    },
+    "edition": {
+      "collection": "Tika-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

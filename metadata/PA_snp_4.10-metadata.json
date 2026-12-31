@@ -17,5 +17,33 @@
     "Buddhist Thought and Ritual_David J. Kalupahana, 2001_(A)",
     "Emotions and the Body in Buddhist Contemplative Practice and Mindfulness-Based Therapy…Somatic Intelligenc_ Padmasiri de Silva, 2017",
     "Study of Concentration (Samadhi) in Light Of Myanmar Theravada Buddhist Meditation Teachers_U Dhammissara, 2017"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Snp 4.10",
+      "pts": "Snp 166"
+    },
+    "titles": {
+      "original": "Purābheda Sutta"
+    },
+    "location": {
+      "section": "Suttanipāta (snp)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0505m.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:poetry",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

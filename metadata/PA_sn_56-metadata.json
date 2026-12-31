@@ -12,5 +12,31 @@
     "Metaphor and Pedagogy in Early Buddhist Literature… Two Sutras from Senior Collection of Gandhai Manuscripts_JA Marino,  2017",
     "History of Indian Literature II_MAURICE WINTERNITZ, 1933",
     "Buddhist Foundations of Mindfulness_Edo Shonin, William Van Gordon, Nirbhay N. Singh, eds., 2015"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "SN 56"
+    },
+    "titles": {
+      "original": "Sacca Saṁyutta"
+    },
+    "location": {
+      "section": "Saṁyuttanikāya (sn)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0305m.mul11.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

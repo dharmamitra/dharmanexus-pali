@@ -13,5 +13,31 @@
     "Detailed Outlines of Ch. 1-9 of the Abhidharmakosabhasya. Ch.1. Exposition of the Sense-Elements (Dhatunirdesa)_2306 p",
     "Lexikon des Buddhismus. Grundbegriffe – Traditionen – Praxis_Klaus-Josef Notz, 2001",
     "Sarvastivada Abhidharma_Dhammajoti, 2007"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Iti 43 (It 2.16 PTS It 37)"
+    },
+    "titles": {
+      "original": "Ajāta Sutta"
+    },
+    "location": {
+      "section": "Itivuttaka (iti)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0504m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -9,5 +9,33 @@
   "reflit_confidence": "high",
   "reflit_sources": [
     "PA_tha-ap_42 catalog record"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tha-Ap 42"
+    },
+    "titles": {
+      "original": "Kapparukkhiyattheraapadāna"
+    },
+    "location": {
+      "section": "Therāpadāna (tha-ap)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0510m1.mul3.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:biography",
+      "genre:narrative",
+      "genre:poetry",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -11,5 +11,31 @@
     "Selected Papers on Pali Studies_Oskar von Hinüber, 1994",
     "Abhisamacarika Dharmah. Verhaltensregeln fuer buddhistische Moenche der Mahasamghika-Lokottaravadins. II_Seishi Karashima, 2012",
     "Study of the concept of loving kindness_SI TI LA, 2014"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika S0501t"
+    },
+    "titles": {
+      "original": "Nettivibhāvinī"
+    },
+    "location": {
+      "section": "Tikā Khuddakanikāya (tika-s05)"
+    },
+    "edition": {
+      "collection": "Tika-Sutta",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

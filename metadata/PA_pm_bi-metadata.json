@@ -12,5 +12,29 @@
     "Vorschriften fur die Buddhistische Nonnengemeinde im Vinaya Pitaka der Theravadin_Ute Hüsken, 1997",
     "History of Indian Buddhism_Etienne Lamotte, 1988 (1958)",
     "Indian Buddhism. A Survey With Bibliographical Notes_Hajime Nakamura, 1980"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Pm Bi"
+    },
+    "titles": {
+      "original": "Bhikkhunī Pātimokkha"
+    },
+    "location": {
+      "section": "Pātimokkha (pm)"
+    },
+    "edition": {
+      "collection": "Vinaya"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

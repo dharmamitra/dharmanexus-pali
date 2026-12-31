@@ -14,5 +14,31 @@
     "Tradition and development in the mo-ho-seng-chi'i-lu (Mahasanghika)_Kang-yuan Sung,  1999",
     "Sarvastivada Literature_Anukul Chandra Banerjee, 1979",
     "Prebish_Survey of Vinaya literature"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 11"
+    },
+    "titles": {
+      "original": "Kammakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m3.mul0.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

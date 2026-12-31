@@ -14,5 +14,32 @@
     "Sacred biography in the Buddhist Traditions of South and Southeast Asia_Juliane Schober, ed., 1997",
     "Schmithausen_Maitri magic",
     "Skilling_Jātaka and Paññāsa-jātaka in South-East Asia"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Ja 203"
+    },
+    "titles": {
+      "original": "Khaṇḍajātaka"
+    },
+    "location": {
+      "section": "Jātaka (ja)"
+    },
+    "edition": {
+      "collection": "Sutta",
+      "link": "https://tipitaka.org/romn/cscd/s0513m.mul1.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:narrative",
+      "genre:sutra",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

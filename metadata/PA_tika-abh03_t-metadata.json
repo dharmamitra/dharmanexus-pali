@@ -10,5 +10,33 @@
   "reflit_sources": [
     "catalog record",
     "Reference Table of Pali Literature_Bhikkhu Nyanatusita, 2008"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Tika Abh03t"
+    },
+    "titles": {
+      "original": "Pañcapakaraṇa-mūlaṭīkā"
+    },
+    "location": {
+      "section": "Tīkā Pañcapakaraṇa-mūlaṭīkā (tika-abh03)"
+    },
+    "edition": {
+      "collection": "Tika-Abhidhamma",
+      "link": "https://tipitaka.org/romn/",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:commentary",
+      "genre:sastra",
+      "school:abhidharma",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }

@@ -14,5 +14,31 @@
     "Skilling_Theravada in history",
     "Tradition and development in the mo-ho-seng-chi'i-lu (Mahasanghika)_Kang-yuan Sung,  1999",
     "Entrance to the Vinaya. Vinayamukha Vol.3_1983"
-  ]
+  ],
+  "attributes": {
+    "schema": 1,
+    "ids": {
+      "sutta": "Kd 13"
+    },
+    "titles": {
+      "original": "Samuccayakkhandhaka"
+    },
+    "location": {
+      "section": "Khandhaka (kd)"
+    },
+    "edition": {
+      "collection": "Vinaya",
+      "link": "https://tipitaka.org/romn/cscd/vin02m3.mul2.xml",
+      "source": "tipitaka.org (CST)"
+    },
+    "text_status": "etext",
+    "tags": [
+      "genre:vinaya",
+      "tradition:theravada",
+      "vehicle:sravakayana"
+    ],
+    "provenance": {
+      "tags": "generated from the catalogue records by an LLM, with rule-based traditions and vehicles"
+    }
+  }
 }
